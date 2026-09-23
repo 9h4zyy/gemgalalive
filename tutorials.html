@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemgala Tutorials | Registration, Host, Agent & Withdrawal Guides</title>
+    <meta name="description"
+        content="Explore step-by-step Gemgala tutorials covering registration, face verification, profile setup, host invitations, agency commissions, and MetWallet withdrawal.">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gemgala: {
+                            DEFAULT: '#03a874',
+                            dark: '#02865c',
+                            deep: '#026042',
+                            light: '#e6f6f1',
+                            muted: '#f0fdf8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
+
+    <!-- Floating Rounded Centered Navbar -->
+    <header class="fixed top-4 inset-x-0 z-50 max-w-6xl mx-auto px-4">
+        <nav class="floating-navbar px-6 py-3 flex justify-between items-center transition-all duration-300">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-9 h-9 object-contain rounded-xl shadow-md group-hover:scale-105 transition-transform">
+                <span class="font-extrabold text-xl tracking-tight text-slate-900 group-hover:text-gemgala transition-colors">Gemgala</span>
+            </a>
+
+            <div class="hidden lg:flex space-x-6 items-center">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="registration.html" class="nav-link">Registration</a>
+                <a href="host.html" class="nav-link">Host Guide</a>
+                <a href="agent.html" class="nav-link">Agent Guide</a>
+                <a href="earn.html" class="nav-link">Earnings</a>
+                <a href="withdrawal.html" class="nav-link">Withdrawal</a>
+                <a href="tutorials.html" class="nav-link active">Tutorials</a>
+            </div>
+
+            <div class="hidden lg:block">
+                <a href="registration.html" class="btn-glass px-6 py-2.5 rounded-full font-bold text-sm">Join Now</a>
+            </div>
+
+            <div class="lg:hidden flex items-center">
+                <button id="mobile-menu-btn" class="p-2 text-slate-700 hover:text-gemgala focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
+            <a href="index.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
+            <a href="registration.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
+            <a href="host.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host Guide</a>
+            <a href="agent.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Agent Guide</a>
+            <a href="earn.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
+            <a href="withdrawal.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Withdrawal</a>
+            <a href="tutorials.html" class="block px-4 py-2.5 rounded-xl bg-gemgala-light text-gemgala font-bold">Tutorials</a>
+            <a href="registration.html" class="block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-emerald-50/70 via-white to-slate-50">
+        <div class="gradient-hero-overlay"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <span class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-100/80 text-gemgala font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-200">
+                Step-by-Step Knowledge Base
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-6">
+                Gemgala Tutorials & <span class="gradient-text">Step-by-Step Guides</span>
+            </h1>
+            <p class="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed max-w-2xl mx-auto">
+                Everything you need to get started with Gemgala, organized in one place. From creating your account to learning about hosts, agents, invitations, commissions, and withdrawal setup, use the guides below to find exactly what you need.
+            </p>
+        </div>
+    </section>
+
+    <!-- Tutorials Cards Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Registration Tutorial Card -->
+                <div class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    <div>
+                        <div class="img-preview-box mb-6">
+                            <img src="Join Gemgala/How to join gemgala app.png" alt="Registration tutorial thumbnail" class="w-full h-36 object-cover rounded-lg zoomable-img">
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Gemgala Registration Tutorial</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Learn how to download Gemgala, register using email, phone, or Google, and complete your initial account information.
+                        </p>
+                    </div>
+                    <a href="registration.html" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
+                        Read Tutorial Page &rarr;
+                    </a>
+                </div>
+
+                <!-- Invite New User Card -->
+                <div class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    <div>
+                        <div class="img-preview-box mb-6">
+                            <img src="How to add new host.png" alt="How to invite new user thumbnail" class="w-full h-36 object-cover rounded-lg zoomable-img">
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">How to Invite New Users</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Learn how to invite new users as an agent to earn various rewards on Gemgala.
+                        </p>
+                    </div>
+                    <a href="agent.html" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
+                        View Agent Guide Page &rarr;
+                    </a>
+                </div>
+
+                <!-- Commission Guide Card -->
+                <div class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    <div>
+                        <div class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Gemgala Agency Commission Guide</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Understand the 30-day achievement system, commission ratios, invitee activity, and the example commission formula shown in the agency documentation.
+                        </p>
+                    </div>
+                    <a href="agent.html" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
+                        View Agent Guide &rarr;
+                    </a>
+                </div>
+
+                <!-- Host & Agent Earnings Card -->
+                <div class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    <div>
+                        <div class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Host & Agent Earnings</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Learn two models for users interested in earning through Gemgala: host activity and the agent invitation system.
+                        </p>
+                    </div>
+                    <a href="earn.html" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
+                        Learn How Earnings Work &rarr;
+                    </a>
+                </div>
+
+                <!-- Withdrawal Tutorial Card -->
+                <div class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all lg:col-span-2">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center mb-6">
+                        <div class="img-preview-box">
+                            <img src="How to bind wallet to withdraw.png" alt="Withdrawal tutorial thumbnail" class="w-full h-36 object-cover rounded-lg zoomable-img">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">Gemgala Withdrawal Guide</h3>
+                            <p class="text-slate-600 leading-relaxed">
+                                Learn how to connect MetWallet to Gemgala for withdrawal. Follow the step-by-step Gemgala wallet binding tutorial.
+                            </p>
+                        </div>
+                    </div>
+                    <a href="withdrawal.html" class="btn-glass text-center py-3.5 px-6 rounded-xl font-bold text-sm">
+                        View Withdrawal Guide Page &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions</h2>
+                <p class="text-slate-600 text-lg">General Tutorial Directory Questions</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Where should a new Gemgala user start?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Start with the registration tutorial and complete your profile and verification.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Where can I learn about becoming a host?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Visit our <a href="host.html" class="text-gemgala font-bold underline">Gemgala Host Guide</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Where can I learn about becoming an agent?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Visit our <a href="agent.html" class="text-gemgala font-bold underline">Gemgala Agent Guide</a> for the invitation and commission structure.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Where can I find the withdrawal tutorial?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Visit our <a href="withdrawal.html" class="text-gemgala font-bold underline">Gemgala Withdrawal Guide</a> for the MetWallet binding instructions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Are these tutorials up-to-date?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Yes. We always ensure our tutorial is up-to-date to the Gemgala policy and rules.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA Banner Section -->
+    <section class="py-16 gradient-bg text-white">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Ready to Start?</h2>
+            <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
+                Use our referral link to join Gemgala, then return to these tutorials whenever you need help with the next step.
+            </p>
+            <a href="registration.html" class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
+                Join Gemgala Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center space-x-3">
+                    <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-8 h-8 rounded-lg">
+                    <span class="font-bold text-xl text-white">Gemgala Agency Guide</span>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+                    <a href="index.html" class="hover:text-emerald-400 transition-colors">Home</a>
+                    <a href="registration.html" class="hover:text-emerald-400 transition-colors">Registration</a>
+                    <a href="host.html" class="hover:text-emerald-400 transition-colors">Host Guide</a>
+                    <a href="agent.html" class="hover:text-emerald-400 transition-colors">Agent Guide</a>
+                    <a href="earn.html" class="hover:text-emerald-400 transition-colors">Earnings</a>
+                    <a href="withdrawal.html" class="hover:text-emerald-400 transition-colors">Withdrawal</a>
+                    <a href="tutorials.html" class="hover:text-emerald-400 transition-colors">Tutorials</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+                &copy; <script>document.write(new Date().getFullYear())</script> Gemgala Agency Guide. All rights reserved. Official Agency Referral Guide.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                const icon = header.querySelector('svg');
+                
+                document.querySelectorAll('.accordion-content').forEach(item => {
+                    if (item !== content) {
+                        item.classList.remove('active');
+                        item.previousElementSibling.querySelector('svg')?.classList.remove('rotate-180');
+                    }
+                });
+
+                content.classList.toggle('active');
+                icon?.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+    <script src="lightbox.js"></script>
+</body>
+
+</html>

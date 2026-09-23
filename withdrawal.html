@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemgala Withdrawal Guide | How to Bind MetWallet</title>
+    <meta name="description"
+        content="Learn how to connect MetWallet to Gemgala for withdrawal. Follow the step-by-step Gemgala wallet binding tutorial.">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gemgala: {
+                            DEFAULT: '#03a874',
+                            dark: '#02865c',
+                            deep: '#026042',
+                            light: '#e6f6f1',
+                            muted: '#f0fdf8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
+
+    <!-- Floating Rounded Centered Navbar -->
+    <header class="fixed top-4 inset-x-0 z-50 max-w-6xl mx-auto px-4">
+        <nav class="floating-navbar px-6 py-3 flex justify-between items-center transition-all duration-300">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-9 h-9 object-contain rounded-xl shadow-md group-hover:scale-105 transition-transform">
+                <span class="font-extrabold text-xl tracking-tight text-slate-900 group-hover:text-gemgala transition-colors">Gemgala</span>
+            </a>
+
+            <div class="hidden lg:flex space-x-6 items-center">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="registration.html" class="nav-link">Registration</a>
+                <a href="host.html" class="nav-link">Host Guide</a>
+                <a href="agent.html" class="nav-link">Agent Guide</a>
+                <a href="earn.html" class="nav-link">Earnings</a>
+                <a href="withdrawal.html" class="nav-link active">Withdrawal</a>
+                <a href="tutorials.html" class="nav-link">Tutorials</a>
+            </div>
+
+            <div class="hidden lg:block">
+                <a href="registration.html" class="btn-glass px-6 py-2.5 rounded-full font-bold text-sm">Join Now</a>
+            </div>
+
+            <div class="lg:hidden flex items-center">
+                <button id="mobile-menu-btn" class="p-2 text-slate-700 hover:text-gemgala focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
+            <a href="index.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
+            <a href="registration.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
+            <a href="host.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host Guide</a>
+            <a href="agent.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Agent Guide</a>
+            <a href="earn.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
+            <a href="withdrawal.html" class="block px-4 py-2.5 rounded-xl bg-gemgala-light text-gemgala font-bold">Withdrawal</a>
+            <a href="tutorials.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Tutorials</a>
+            <a href="#withdrawal-steps" class="block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Read Withdrawal Tutorial</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white">
+        <div class="gradient-hero-overlay"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <span class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-500/30">
+                MetWallet Payment Integration
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-5xl font-extrabold text-white leading-tight mb-6">
+                Gemgala <span class="text-emerald-400">Withdrawal Information</span>
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 mb-8 leading-relaxed max-w-2xl mx-auto">
+                All of your hard work on Gemgala can be easily withdrawn with these simple steps.
+            </p>
+            <a href="#withdrawal-steps" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
+                Read Withdrawal Tutorial
+            </a>
+        </div>
+    </section>
+
+    <!-- Requirements Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Withdrawal Requirements</h2>
+                <p class="text-slate-600 text-lg">Prerequisites before submitting your withdrawal</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-emerald-50/60 p-8 rounded-3xl border border-emerald-100 flex gap-6 items-start hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-gemgala text-white font-extrabold rounded-2xl flex-shrink-0 flex items-center justify-center shadow-md shadow-gemgala/30">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Card 1: Link a Withdrawal Account</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            You must link a MetWallet account to Gemgala before able to withdraw.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-emerald-50/60 p-8 rounded-3xl border border-emerald-100 flex gap-6 items-start hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-gemgala text-white font-extrabold rounded-2xl flex-shrink-0 flex items-center justify-center shadow-md shadow-gemgala/30">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Card 2: Meet the Minimum Amount</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            You must at least have $10 or 100.000 Gems in your account.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Link Metwallet Account Section -->
+    <section id="withdrawal-steps" class="py-20 bg-emerald-50/40 border-y border-emerald-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">How to Link MetWallet Account</h2>
+                <p class="text-slate-600 text-lg">Follow these 6 simple steps to bind your wallet</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+                <div class="bg-white p-6 rounded-2xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                    <div class="w-10 h-10 bg-gemgala text-white font-bold rounded-full flex items-center justify-center flex-shrink-0">1</div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">Step 1: Open &ldquo;Gems&rdquo; menu</h3>
+                        <p class="text-sm text-slate-600">Go to your Gemgala profile and select Gems.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                    <div class="w-10 h-10 bg-gemgala text-white font-bold rounded-full flex items-center justify-center flex-shrink-0">2</div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">Step 2: Select Withdraw</h3>
+                        <p class="text-sm text-slate-600">From the Gems section, choose Withdraw.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                    <div class="w-10 h-10 bg-gemgala text-white font-bold rounded-full flex items-center justify-center flex-shrink-0">3</div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">Step 3: Choose MetWallet</h3>
+                        <p class="text-sm text-slate-600">Select MetWallet from the available withdrawal options.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                    <div class="w-10 h-10 bg-gemgala text-white font-bold rounded-full flex items-center justify-center flex-shrink-0">4</div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">Step 4: Enter Your Email</h3>
+                        <p class="text-sm text-slate-600">Enter your MetWallet email address requested.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                    <div class="w-10 h-10 bg-gemgala text-white font-bold rounded-full flex items-center justify-center flex-shrink-0">5</div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">Step 5: Enter Code</h3>
+                        <p class="text-sm text-slate-600">Enter the verification code sent to your email.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                    <div class="w-10 h-10 bg-gemgala text-white font-bold rounded-full flex items-center justify-center flex-shrink-0">6</div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">Step 6: Authorize</h3>
+                        <p class="text-sm text-slate-600">Select &ldquo;Authorize&rdquo; to complete binding.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Visual (Pop-up Zoomable) -->
+            <div class="max-w-3xl mx-auto img-preview-box">
+                <h4 class="text-center font-bold text-slate-800 mb-3 text-base">6-Step MetWallet Binding Visual Diagram</h4>
+                <img src="How to bind wallet to withdraw.png" alt="How to bind wallet to withdraw step diagram" class="w-full hero-img-scaled rounded-xl zoomable-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions</h2>
+                <p class="text-slate-600 text-lg">MetWallet Binding & Withdrawal Questions</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Which wallet does the Gemgala tutorial use?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Gemgala uses MetWallet to process all the withdrawal on the platform. For more information regarding what banks, methods, or currency available, please check the MetWallet website.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Where is the withdrawal menu?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Open your Gemgala profile, select Gems, and then select Withdraw.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">Do I need an email address?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Yes. Gemgala require your MetWallet email address.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">What if I don't receive a verification code?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Please try again in a few minutes. Contact us if you're having a problem receiving the verification code.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                        <span class="font-bold text-slate-900 text-lg">What if I have withdrawal issues or errors?</span>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="accordion-content px-6 bg-slate-50">
+                        <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
+                            Contact our team if you're having a problem regarding the withdrawal process.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA Banner Section -->
+    <section class="py-16 gradient-bg text-white">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Have More Questions Regarding Withdrawal?</h2>
+            <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
+                Contact our team right here and we will help solve your earnings withdrawal problem.
+            </p>
+            <a href="registration.html" class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
+                Contact Our Team
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center space-x-3">
+                    <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-8 h-8 rounded-lg">
+                    <span class="font-bold text-xl text-white">Gemgala Agency Guide</span>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+                    <a href="index.html" class="hover:text-emerald-400 transition-colors">Home</a>
+                    <a href="registration.html" class="hover:text-emerald-400 transition-colors">Registration</a>
+                    <a href="host.html" class="hover:text-emerald-400 transition-colors">Host Guide</a>
+                    <a href="agent.html" class="hover:text-emerald-400 transition-colors">Agent Guide</a>
+                    <a href="earn.html" class="hover:text-emerald-400 transition-colors">Earnings</a>
+                    <a href="withdrawal.html" class="hover:text-emerald-400 transition-colors">Withdrawal</a>
+                    <a href="tutorials.html" class="hover:text-emerald-400 transition-colors">Tutorials</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+                &copy; <script>document.write(new Date().getFullYear())</script> Gemgala Agency Guide. All rights reserved. Official Agency Referral Guide.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                const icon = header.querySelector('svg');
+                
+                document.querySelectorAll('.accordion-content').forEach(item => {
+                    if (item !== content) {
+                        item.classList.remove('active');
+                        item.previousElementSibling.querySelector('svg')?.classList.remove('rotate-180');
+                    }
+                });
+
+                content.classList.toggle('active');
+                icon?.classList.toggle('rotate-180');
+            });
+        });
+    </script>
+    <script src="lightbox.js"></script>
+</body>
+
+</html>
