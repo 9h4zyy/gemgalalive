@@ -9,7 +9,8 @@
         content="Learn how the Gemgala agent system works, how invitations and commission ratios are calculated, and how to start building your Gemgala network.">
 
     <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -30,7 +31,7 @@
             }
         }
     </script>
-    
+
     <!-- Custom Stylesheet -->
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -41,8 +42,10 @@
     <header class="fixed top-4 inset-x-0 z-50 max-w-6xl mx-auto px-4">
         <nav class="floating-navbar px-6 py-3 flex justify-between items-center transition-all duration-300">
             <a href="index.html" class="flex items-center space-x-3 group">
-                <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-9 h-9 object-contain rounded-xl shadow-md group-hover:scale-105 transition-transform">
-                <span class="font-extrabold text-xl tracking-tight text-slate-900 group-hover:text-gemgala transition-colors">Gemgala</span>
+                <img src="Gemgala logo.webp" alt="Gemgala Logo"
+                    class="w-9 h-9 object-contain rounded-xl shadow-md group-hover:scale-105 transition-transform">
+                <span
+                    class="font-extrabold text-xl tracking-tight text-slate-900 group-hover:text-gemgala transition-colors">Gemgala</span>
             </a>
 
             <div class="hidden lg:flex space-x-6 items-center">
@@ -62,39 +65,52 @@
             <div class="lg:hidden flex items-center">
                 <button id="mobile-menu-btn" class="p-2 text-slate-700 hover:text-gemgala focus:outline-none">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
                     </svg>
                 </button>
             </div>
         </nav>
 
-        <div id="mobile-menu" class="hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
-            <a href="index.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
-            <a href="registration.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
-            <a href="host.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host Guide</a>
-            <a href="agent.html" class="block px-4 py-2.5 rounded-xl bg-gemgala-light text-gemgala font-bold">Agent Guide</a>
-            <a href="earn.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
-            <a href="withdrawal.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Withdrawal</a>
-            <a href="tutorials.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Tutorials</a>
-            <a href="registration.html" class="block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Become a Gemgala Agent</a>
+        <div id="mobile-menu"
+            class="hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
+            <a href="index.html"
+                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
+            <a href="registration.html"
+                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
+            <a href="host.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host
+                Guide</a>
+            <a href="agent.html" class="block px-4 py-2.5 rounded-xl bg-gemgala-light text-gemgala font-bold">Agent
+                Guide</a>
+            <a href="earn.html"
+                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
+            <a href="withdrawal.html"
+                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Withdrawal</a>
+            <a href="tutorials.html"
+                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Tutorials</a>
+            <a href="registration.html" class="block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Become a
+                Gemgala Agent</a>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white">
+    <section
+        class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white">
         <div class="gradient-hero-overlay"></div>
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
-            <span class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-500/30">
+            <span
+                class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-500/30">
                 Agency Commission System
             </span>
             <h1 class="text-4xl sm:text-5xl lg:text-5xl font-extrabold text-white leading-tight mb-6">
                 Become a <span class="text-emerald-400">Gemgala Agent</span>
             </h1>
             <p class="text-base sm:text-lg text-slate-300 mb-8 leading-relaxed max-w-2xl mx-auto">
-                Becoming an agent is the alternative way you can earn on Gemgala. Invite other users and build your own team around the world.
+                Becoming an agent is the alternative way you can earn on Gemgala. Invite other users and build your own
+                team around the world.
             </p>
-            <a href="registration.html" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
-                Become a Gemgala Agent
+            <a href="earn.html" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
+                Learn More
             </a>
         </div>
     </section>
@@ -109,21 +125,28 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                 <div class="bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
-                    <div class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
+                    <div
+                        class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z">
+                            </path>
                         </svg>
                     </div>
                     <h3 class="text-2xl font-bold text-slate-900 mb-3">Card 1: Invite Rewards</h3>
                     <p class="text-slate-600 leading-relaxed">
-                        Every time you successfully invite new users, you will receive 10.000 Gems or $1, and even more every time they earn on their own.
+                        Every time you successfully invite new users, you will receive 10.000 Gems or $1, and even more
+                        every time they earn on their own.
                     </p>
                 </div>
 
                 <div class="bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
-                    <div class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
+                    <div
+                        class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                            </path>
                         </svg>
                     </div>
                     <h3 class="text-2xl font-bold text-slate-900 mb-3">Card 2: Gold Coin Agency</h3>
@@ -139,13 +162,16 @@
     <section class="py-20 bg-emerald-50/40 border-y border-emerald-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">How to Invite New Users to Your Agency</h2>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">How to Invite New Users to Your
+                    Agency</h2>
                 <p class="text-slate-600 text-lg">Follow these two simple steps inside the Gemgala app</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
                 <div class="bg-white p-8 rounded-3xl border border-emerald-100 shadow-sm flex items-start gap-4">
-                    <div class="w-12 h-12 bg-gemgala text-white font-extrabold text-xl rounded-full flex items-center justify-center flex-shrink-0">1</div>
+                    <div
+                        class="w-12 h-12 bg-gemgala text-white font-extrabold text-xl rounded-full flex items-center justify-center flex-shrink-0">
+                        1</div>
                     <div>
                         <h3 class="font-bold text-lg text-slate-900 mb-2">Step 1</h3>
                         <p class="text-slate-600">Go to your profile, and click the &ldquo;Invite&rdquo; menu.</p>
@@ -153,7 +179,9 @@
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-emerald-100 shadow-sm flex items-start gap-4">
-                    <div class="w-12 h-12 bg-gemgala text-white font-extrabold text-xl rounded-full flex items-center justify-center flex-shrink-0">1</div>
+                    <div
+                        class="w-12 h-12 bg-gemgala text-white font-extrabold text-xl rounded-full flex items-center justify-center flex-shrink-0">
+                        1</div>
                     <div>
                         <h3 class="font-bold text-lg text-slate-900 mb-2">Step 2</h3>
                         <p class="text-slate-600">Click &ldquo;Share&rdquo; to copy the link for you to share.</p>
@@ -163,7 +191,8 @@
 
             <!-- Clean floating image without white box background -->
             <div class="max-w-3xl mx-auto flex justify-center">
-                <img src="How to add new host.png" alt="How to invite new users to agency tutorial" class="hero-img-scaled rounded-2xl zoomable-img shadow-xl">
+                <img src="How to add new host.png" alt="How to invite new users to agency tutorial"
+                    class="hero-img-scaled rounded-2xl zoomable-img shadow-xl">
             </div>
         </div>
     </section>
@@ -172,7 +201,8 @@
     <section class="py-12 bg-white text-center">
         <div class="max-w-4xl mx-auto px-4">
             <h2 class="text-2xl font-bold text-slate-900 mb-3">How to Join Gemgala as Agent</h2>
-            <p class="text-slate-600 mb-6">For the complete guide to join as an agent, please visit our registration page right here &rarr;</p>
+            <p class="text-slate-600 mb-6">For the complete guide to join as an agent, please visit our registration
+                page right here &rarr;</p>
             <a href="registration.html" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
                 Visit Registration Page &rarr;
             </a>
@@ -183,9 +213,13 @@
     <section class="py-20 bg-slate-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="inline-block bg-emerald-500/20 text-emerald-400 font-bold px-4 py-1 rounded-full text-xs uppercase mb-4 border border-emerald-500/30">Official Ratio Table</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Understanding the Coin Seller Agency Commission</h2>
-                <p class="text-slate-300 text-lg">Learn the Gemgala commission table ratio and examples exclusive for Gemgala agent coin seller.</p>
+                <span
+                    class="inline-block bg-emerald-500/20 text-emerald-400 font-bold px-4 py-1 rounded-full text-xs uppercase mb-4 border border-emerald-500/30">Official
+                    Ratio Table</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Understanding the Coin Seller Agency
+                    Commission</h2>
+                <p class="text-slate-300 text-lg">Learn the Gemgala commission table ratio and examples exclusive for
+                    Gemgala agent coin seller.</p>
             </div>
 
             <!-- High Visibility Responsive Table (Fits Mobile Screens Without Horizontal Scroll) -->
@@ -199,42 +233,85 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td class="text-center font-bold">1</td><td>50.000</td><td class="text-right font-bold text-emerald-600">1%</td></tr>
-                        <tr><td class="text-center font-bold">2</td><td>150.000</td><td class="text-right font-bold text-emerald-600">2%</td></tr>
-                        <tr><td class="text-center font-bold">3</td><td>500.000</td><td class="text-right font-bold text-emerald-600">3%</td></tr>
-                        <tr><td class="text-center font-bold">4</td><td>1.500.000</td><td class="text-right font-bold text-emerald-600">4%</td></tr>
-                        <tr><td class="text-center font-bold">5</td><td>5.000.000</td><td class="text-right font-bold text-emerald-600">5%</td></tr>
-                        <tr><td class="text-center font-bold">6</td><td>15.000.000</td><td class="text-right font-bold text-emerald-600">10%</td></tr>
-                        <tr><td class="text-center font-bold">7</td><td>50.000.000</td><td class="text-right font-bold text-emerald-600">15%</td></tr>
-                        <tr><td class="text-center font-bold">8</td><td>150.000.000</td><td class="text-right font-bold text-emerald-600">20%</td></tr>
+                        <tr>
+                            <td class="text-center font-bold">1</td>
+                            <td>50.000</td>
+                            <td class="text-right font-bold text-emerald-600">1%</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center font-bold">2</td>
+                            <td>150.000</td>
+                            <td class="text-right font-bold text-emerald-600">2%</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center font-bold">3</td>
+                            <td>500.000</td>
+                            <td class="text-right font-bold text-emerald-600">3%</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center font-bold">4</td>
+                            <td>1.500.000</td>
+                            <td class="text-right font-bold text-emerald-600">4%</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center font-bold">5</td>
+                            <td>5.000.000</td>
+                            <td class="text-right font-bold text-emerald-600">5%</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center font-bold">6</td>
+                            <td>15.000.000</td>
+                            <td class="text-right font-bold text-emerald-600">10%</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center font-bold">7</td>
+                            <td>50.000.000</td>
+                            <td class="text-right font-bold text-emerald-600">15%</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center font-bold">8</td>
+                            <td>150.000.000</td>
+                            <td class="text-right font-bold text-emerald-600">20%</td>
+                        </tr>
                     </tbody>
                 </table>
             </div>
 
             <!-- Notes Section -->
             <div class="max-w-4xl mx-auto bg-slate-800 p-8 rounded-3xl border border-slate-700 mb-16">
-                <h3 class="text-xl font-bold text-emerald-400 mb-4 uppercase tracking-wider text-sm">Important Calculation Notes:</h3>
+                <h3 class="text-xl font-bold text-emerald-400 mb-4 uppercase tracking-wider text-sm">Important
+                    Calculation Notes:</h3>
                 <ul class="space-y-4 text-slate-300 text-sm leading-relaxed">
                     <li class="flex items-start gap-3">
-                        <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center flex-shrink-0 text-xs">a</span>
-                        <span><strong>How to calculate your Achievement:</strong> Achievement = (Total coins top-up/100) + Total gems the last 30 days</span>
+                        <span
+                            class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center flex-shrink-0 text-xs">a</span>
+                        <span><strong>How to calculate your Achievement:</strong> Achievement = (Total coins top-up/100)
+                            + Total gems the last 30 days</span>
                     </li>
                     <li class="flex items-start gap-3">
-                        <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center flex-shrink-0 text-xs">b</span>
-                        <span>The agent commission ratio is calculated based on the cumulative income of the past 30 days (achievement), including all the income of the inviter and the invitee, and is calculated in real time.</span>
+                        <span
+                            class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center flex-shrink-0 text-xs">b</span>
+                        <span>The agent commission ratio is calculated based on the cumulative income of the past 30
+                            days (achievement), including all the income of the inviter and the invitee, and is
+                            calculated in real time.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                        <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center flex-shrink-0 text-xs">c</span>
-                        <span>To join as a coin seller agent, you must make a one-time top-up of $1000 and contact the Gemgala team to apply.</span>
+                        <span
+                            class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center flex-shrink-0 text-xs">c</span>
+                        <span>To join as a coin seller agent, you must make a one-time top-up of $1000 and contact the
+                            Gemgala team to apply.</span>
                     </li>
                 </ul>
             </div>
 
             <!-- Formula Section -->
-            <div class="max-w-4xl mx-auto bg-gradient-to-r from-emerald-900/80 to-slate-800 p-8 rounded-3xl border border-emerald-600/50 text-center mb-16 shadow-xl">
+            <div
+                class="max-w-4xl mx-auto bg-gradient-to-r from-emerald-900/80 to-slate-800 p-8 rounded-3xl border border-emerald-600/50 text-center mb-16 shadow-xl">
                 <h3 class="text-2xl font-bold text-white mb-2">Your Commission Formula</h3>
-                <p class="text-slate-300 mb-6">To know your actual commission after knowing your Achievement, use the following formula:</p>
-                <div class="bg-slate-950 p-4 rounded-xl border border-emerald-500/40 text-emerald-400 font-mono font-bold text-base sm:text-lg md:text-xl overflow-x-auto">
+                <p class="text-slate-300 mb-6">To know your actual commission after knowing your Achievement, use the
+                    following formula:</p>
+                <div
+                    class="bg-slate-950 p-4 rounded-xl border border-emerald-500/40 text-emerald-400 font-mono font-bold text-base sm:text-lg md:text-xl overflow-x-auto">
                     My Commission Reward = Invitees' Achievement &times; (My Ratio &minus; My Invitees' Ratio)
                 </div>
             </div>
@@ -243,16 +320,22 @@
             <div class="max-w-4xl mx-auto bg-slate-800 p-8 rounded-3xl border border-slate-700">
                 <h3 class="text-2xl font-bold text-white mb-4">Commission Examples & Network Calculation</h3>
                 <p class="text-slate-300 mb-8 leading-relaxed">
-                    According to the network hierarchy (Agent A with sub-agents B & C, and invitees D, E, F) and following the formula, we determine the exact earnings:
+                    According to the network hierarchy (Agent A with sub-agents B & C, and invitees D, E, F) and
+                    following the formula, we determine the exact earnings:
                 </p>
 
                 <div class="space-y-6 bg-slate-900 p-6 rounded-2xl border border-slate-700 text-sm">
                     <div>
                         <h4 class="font-bold text-emerald-400 text-base mb-2">1. Agent Achievement Breakdown:</h4>
                         <ul class="list-disc list-inside space-y-1 text-slate-300">
-                            <li><strong>B Achievement</strong> = B income + D income = 17M + 7M = <strong>24M</strong></li>
-                            <li><strong>C Achievement</strong> = C income + E income + F income = 23M + 7M + 13M = <strong>43M</strong></li>
-                            <li><strong>A Achievement</strong> = A income + B income + C income = 15M + 17M + 43M = <strong>65M</strong></li>
+                            <li><strong>B Achievement</strong> = B income + D income = 17M + 7M = <strong>24M</strong>
+                            </li>
+                            <li><strong>C Achievement</strong> = C income + E income + F income = 23M + 7M + 13M =
+                                <strong>43M</strong>
+                            </li>
+                            <li><strong>A Achievement</strong> = A income + B income + C income = 15M + 17M + 43M =
+                                <strong>65M</strong>
+                            </li>
                         </ul>
                     </div>
 
@@ -267,17 +350,20 @@
 
                     <div class="border-t border-slate-800 pt-4">
                         <h4 class="font-bold text-emerald-400 text-base mb-2">3. Agent B Commission:</h4>
-                        <p class="text-slate-300">7M &times; (10% &minus; 0%) = <strong>0,7M Gems</strong> (or 700,000 Gems = <strong>$70</strong>)</p>
+                        <p class="text-slate-300">7M &times; (10% &minus; 0%) = <strong>0,7M Gems</strong> (or 700,000
+                            Gems = <strong>$70</strong>)</p>
                     </div>
 
                     <div class="border-t border-slate-800 pt-4">
                         <h4 class="font-bold text-emerald-400 text-base mb-2">4. Agent C Commission:</h4>
-                        <p class="text-slate-300">(7M &times; (10% &minus; 0%)) + (13M &times; (10% &minus; 0%)) = 700.000 + 1.300.000 = <strong>2.000.000 Gems</strong> (= <strong>$70</strong>)</p>
+                        <p class="text-slate-300">(7M &times; (10% &minus; 0%)) + (13M &times; (10% &minus; 0%)) =
+                            700.000 + 1.300.000 = <strong>2.000.000 Gems</strong> (= <strong>$70</strong>)</p>
                     </div>
 
                     <div class="border-t border-slate-800 pt-4">
                         <h4 class="font-bold text-emerald-400 text-base mb-2">5. Agent A Commission:</h4>
-                        <p class="text-slate-300 mb-1">(17M &times; (15% &minus; 10%)) + (43M &times; (15% &minus; 10%))</p>
+                        <p class="text-slate-300 mb-1">(17M &times; (15% &minus; 10%)) + (43M &times; (15% &minus; 10%))
+                        </p>
                         <p class="text-slate-300 mb-1">= (17M &times; 5%) + (43M &times; 5%) = 850.000 + 2.150.000</p>
                         <p class="text-emerald-400 font-bold text-base">= 3M Gems = $300</p>
                     </div>
@@ -296,38 +382,49 @@
 
             <div class="space-y-4">
                 <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
-                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                    <button
+                        class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
                         <span class="font-bold text-slate-900 text-lg">What does a Gemgala agent do?</span>
-                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
                         </svg>
                     </button>
                     <div class="accordion-content px-6 bg-slate-50">
                         <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
-                            A Gemgala agent invites users and builds a team and guides them on the platform. This team will then contribute to the agent's commission calculation.
+                            A Gemgala agent invites users and builds a team and guides them on the platform. This team
+                            will then contribute to the agent's commission calculation.
                         </p>
                     </div>
                 </div>
 
                 <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
-                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                    <button
+                        class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
                         <span class="font-bold text-slate-900 text-lg">Is the commission percentage fixed?</span>
-                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
                         </svg>
                     </button>
                     <div class="accordion-content px-6 bg-slate-50">
                         <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
-                            No. The commission ratio is based on cumulative achievement of the past 30 days and can differ between agents.
+                            No. The commission ratio is based on cumulative achievement of the past 30 days and can
+                            differ between agents.
                         </p>
                     </div>
                 </div>
 
                 <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
-                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                    <button
+                        class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
                         <span class="font-bold text-slate-900 text-lg">What is the 30-day calculation?</span>
-                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
                         </svg>
                     </button>
                     <div class="accordion-content px-6 bg-slate-50">
@@ -338,10 +435,13 @@
                 </div>
 
                 <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
-                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                    <button
+                        class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
                         <span class="font-bold text-slate-900 text-lg">Can sub-agents contribute to the network?</span>
-                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
                         </svg>
                     </button>
                     <div class="accordion-content px-6 bg-slate-50">
@@ -352,15 +452,19 @@
                 </div>
 
                 <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
-                    <button class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
+                    <button
+                        class="accordion-header w-full flex justify-between items-center p-6 text-left focus:outline-none hover:bg-slate-50 transition-colors">
                         <span class="font-bold text-slate-900 text-lg">Is agent income guaranteed?</span>
-                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        <svg class="w-6 h-6 text-gemgala transform transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
                         </svg>
                     </button>
                     <div class="accordion-content px-6 bg-slate-50">
                         <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
-                            No. Unfortunately, the agency is flexible, it may increase or decrease according to the agency's own effort.
+                            No. Unfortunately, the agency is flexible, it may increase or decrease according to the
+                            agency's own effort.
                         </p>
                     </div>
                 </div>
@@ -375,8 +479,9 @@
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
                 Join Gemgala through our referral, begin building your own team, and begin earning on your own terms.
             </p>
-            <a href="registration.html" class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
-                Join as Gemgala Agent
+            <a href="https://getblock.me/u/28002073"
+                class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
+                Join Gemgala Now
             </a>
         </div>
     </section>
@@ -400,7 +505,9 @@
                 </div>
             </div>
             <div class="mt-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
-                &copy; <script>document.write(new Date().getFullYear())</script> Gemgala Agency Guide. All rights reserved. Official Agency Referral Guide.
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Gemgala Agency Guide. All rights reserved.
+                Official Agency Referral Guide.
             </div>
         </div>
     </footer>
@@ -415,7 +522,7 @@
             header.addEventListener('click', () => {
                 const content = header.nextElementSibling;
                 const icon = header.querySelector('svg');
-                
+
                 document.querySelectorAll('.accordion-content').forEach(item => {
                     if (item !== content) {
                         item.classList.remove('active');
