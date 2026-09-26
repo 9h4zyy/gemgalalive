@@ -47,12 +47,65 @@ body {
 
 /* Floating Rounded Center Navbar */
 .floating-navbar {
-    background: rgba(255, 255, 255, 0.92);
+    background: rgba(255, 255, 255, 0.72);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(3, 168, 116, 0.2);
-    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.08), 0 0 15px 0 rgba(3, 168, 116, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.68);
+    box-shadow: 0 12px 34px -10px rgba(15, 23, 42, 0.22), 0 0 20px 0 rgba(3, 168, 116, 0.12);
     border-radius: 9999px;
+}
+
+header.fixed {
+    left: 50%;
+    right: auto;
+    width: min(72rem, calc(100% - 2rem));
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+}
+
+nav.floating-navbar {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+#mobile-menu {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+    header.fixed {
+        width: calc(100% - 1rem);
+        top: 0.75rem;
+    }
+
+    .floating-navbar {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .floating-navbar > a:first-child {
+        min-width: 0;
+    }
+
+    .floating-navbar > a:first-child span {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 641px) and (max-width: 1100px) {
+    .floating-navbar {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .floating-navbar .nav-link {
+        font-size: 0.8rem;
+    }
 }
 
 /* Glassmorphism CTA Buttons */
@@ -118,6 +171,62 @@ body {
     color: #ffffff;
     box-shadow: 0 8px 20px -4px rgba(3, 168, 116, 0.3);
     transform: translateY(-2px);
+}
+
+/* Shared glassmorphism treatment for every CTA button style. */
+.btn-glass,
+.btn-glass-light,
+.btn-gemgala,
+.btn-gemgala-outline,
+a[class*="bg-white"][class*="text-gemgala"] {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: 9999px;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.btn-glass::before,
+.btn-glass-light::before,
+.btn-gemgala::before,
+.btn-gemgala-outline::before,
+a[class*="bg-white"][class*="text-gemgala"]::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(255, 255, 255, 0.32), transparent 48%, rgba(255, 255, 255, 0.12));
+    pointer-events: none;
+    z-index: -1;
+}
+
+.btn-glass:hover,
+.btn-glass-light:hover,
+.btn-gemgala:hover,
+.btn-gemgala-outline:hover,
+a[class*="bg-white"][class*="text-gemgala"]:hover {
+    filter: brightness(1.06);
+    box-shadow: 0 14px 32px -8px rgba(3, 168, 116, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+button.accordion-header {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* Keep menu and accordion controls visually consistent with the glass CTA buttons. */
+#mobile-menu-btn,
+button.accordion-header {
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.24);
+    transition: all 0.3s ease;
+}
+
+#mobile-menu-btn:hover,
+button.accordion-header:hover {
+    background: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 20px -8px rgba(3, 168, 116, 0.35);
 }
 
 /* Active Nav link indicator */
@@ -282,4 +391,12 @@ body {
     margin: 0 auto;
     object-fit: contain;
     border-radius: 1.25rem;
+}
+
+.registration-guide-img {
+    width: min(100%, 21rem);
+    max-height: 30rem;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
 }
