@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer - Gemgala</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-slate-900">
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center space-x-3">
+                    <img src="assets/images/gemgala-logo.webp" alt="Gemgala Logo" width="300" height="300"
+                        class="w-8 h-8 rounded-lg object-contain" loading="lazy">
+                    <span class="font-bold text-xl text-white">Gemgala Agency Guide</span>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+                    <a href="/" class="hover:text-emerald-400 transition-colors">Home</a>
+                    <a href="/registration" class="hover:text-emerald-400 transition-colors">Registration</a>
+                    <a href="/host" class="hover:text-emerald-400 transition-colors">Host Guide</a>
+                    <a href="/agent" class="hover:text-emerald-400 transition-colors">Agent Guide</a>
+                    <a href="/earn" class="hover:text-emerald-400 transition-colors">Earnings</a>
+                    <a href="/withdrawal" class="hover:text-emerald-400 transition-colors">Withdrawal</a>
+                    <a href="/tutorials" class="hover:text-emerald-400 transition-colors">Tutorials</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+                &copy; <span id="current-year"></span> Gemgala Agency Guide. All rights reserved. Official Agency Referral Guide.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gemgala: {
+                            DEFAULT: '#03a874',
+                            dark: '#02865c',
+                            deep: '#026042',
+                            light: '#e6f6f1',
+                            muted: '#f0fdf8'
+                        }
+                    }
+                }
+            }
+        };
+
+        const currentYearEl = document.getElementById('current-year');
+        if (currentYearEl) {
+            currentYearEl.textContent = new Date().getFullYear();
+        }
+    </script>
+</body>
+
+</html>

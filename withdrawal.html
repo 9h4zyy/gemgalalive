@@ -1,91 +1,27 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemgala Withdrawal Guide | How to Bind MetWallet</title>
+    <title>Gemgala Withdrawal Guide | How to Link MetWallet & Withdraw Gems</title>
     <meta name="description"
-        content="Learn how to connect MetWallet to Gemgala for withdrawal. Follow the step-by-step Gemgala wallet binding tutorial.">
+        content="Step-by-step tutorial on how to link your MetWallet account to Gemgala and withdraw your earned Gems safely.">
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        gemgala: {
-                            DEFAULT: '#03a874',
-                            dark: '#02865c',
-                            deep: '#026042',
-                            light: '#e6f6f1',
-                            muted: '#f0fdf8'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    
     <!-- Custom Stylesheet -->
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
 
-    <!-- Floating Rounded Centered Navbar -->
-    <header class="fixed top-4 inset-x-0 z-50 max-w-6xl mx-auto px-4">
-        <nav class="floating-navbar px-6 py-3 flex justify-between items-center transition-all duration-300">
-            <a href="index.html" class="flex items-center space-x-3 group">
-                <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-9 h-9 object-contain rounded-xl shadow-md group-hover:scale-105 transition-transform">
-                <span class="font-extrabold text-xl tracking-tight text-slate-900 group-hover:text-gemgala transition-colors">Gemgala</span>
-            </a>
-
-            <div class="hidden lg:flex space-x-6 items-center">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="registration.html" class="nav-link">Registration</a>
-                <a href="host.html" class="nav-link">Host Guide</a>
-                <a href="agent.html" class="nav-link">Agent Guide</a>
-                <a href="earn.html" class="nav-link">Earnings</a>
-                <a href="withdrawal.html" class="nav-link active">Withdrawal</a>
-                <a href="tutorials.html" class="nav-link">Tutorials</a>
-            </div>
-
-            <div class="hidden lg:block">
-                <a href="registration.html" class="btn-glass px-6 py-2.5 rounded-full font-bold text-sm">Join Now</a>
-            </div>
-
-            <div class="lg:hidden flex items-center">
-                <button id="mobile-menu-btn" class="p-2 text-slate-700 hover:text-gemgala focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
-            </div>
-        </nav>
-
-        <div id="mobile-menu" class="hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
-            <a href="index.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
-            <a href="registration.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
-            <a href="host.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host Guide</a>
-            <a href="agent.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Agent Guide</a>
-            <a href="earn.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
-            <a href="withdrawal.html" class="block px-4 py-2.5 rounded-xl bg-gemgala-light text-gemgala font-bold">Withdrawal</a>
-            <a href="tutorials.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Tutorials</a>
-            <a href="#withdrawal-steps" class="block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Read Withdrawal Tutorial</a>
-        </div>
-    </header>
-
     <!-- Hero Section -->
-    <section class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white">
+    <section
+        class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white">
         <div class="gradient-hero-overlay"></div>
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
-            <span class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-500/30">
-                MetWallet Payment Integration
+            <span
+                class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-500/30">
+                Official Withdrawal Tutorial
             </span>
             <h1 class="text-4xl sm:text-5xl lg:text-5xl font-extrabold text-white leading-tight mb-6">
                 Gemgala <span class="text-emerald-400">Withdrawal Information</span>
@@ -200,7 +136,8 @@
             <!-- Image Visual (Pop-up Zoomable) -->
             <div class="max-w-3xl mx-auto img-preview-box">
                 <h4 class="text-center font-bold text-slate-800 mb-3 text-base">6-Step MetWallet Binding Visual Diagram</h4>
-                <img src="How to bind wallet to withdraw.png" alt="How to bind wallet to withdraw step diagram" class="w-full hero-img-scaled rounded-xl zoomable-img">
+                <img src="assets/images/how-to-bind-wallet-to-withdraw.png" alt="How to bind wallet to withdraw step diagram" width="1600" height="685"
+                    class="w-full hero-img-scaled rounded-xl zoomable-img" loading="lazy">
             </div>
         </div>
     </section>
@@ -210,7 +147,7 @@
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions</h2>
-                <p class="text-slate-600 text-lg">MetWallet Binding & Withdrawal Questions</p>
+                <p class="text-slate-600 text-lg">MetWallet Binding &amp; Withdrawal Questions</p>
             </div>
 
             <div class="space-y-4">
@@ -294,41 +231,30 @@
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
                 Contact our team right here and we will help solve your earnings withdrawal problem.
             </p>
-            <a href="registration.html" class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
+            <a href="/registration" class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
                 Contact Our Team
             </a>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-                <div class="flex items-center space-x-3">
-                    <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-8 h-8 rounded-lg">
-                    <span class="font-bold text-xl text-white">Gemgala Agency Guide</span>
-                </div>
-                <div class="flex flex-wrap justify-center gap-6 text-sm">
-                    <a href="index.html" class="hover:text-emerald-400 transition-colors">Home</a>
-                    <a href="registration.html" class="hover:text-emerald-400 transition-colors">Registration</a>
-                    <a href="host.html" class="hover:text-emerald-400 transition-colors">Host Guide</a>
-                    <a href="agent.html" class="hover:text-emerald-400 transition-colors">Agent Guide</a>
-                    <a href="earn.html" class="hover:text-emerald-400 transition-colors">Earnings</a>
-                    <a href="withdrawal.html" class="hover:text-emerald-400 transition-colors">Withdrawal</a>
-                    <a href="tutorials.html" class="hover:text-emerald-400 transition-colors">Tutorials</a>
-                </div>
-            </div>
-            <div class="mt-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
-                &copy; <script>document.write(new Date().getFullYear())</script> Gemgala Agency Guide. All rights reserved. Official Agency Referral Guide.
-            </div>
-        </div>
-    </footer>
-
-    <!-- JavaScript -->
+    <!-- Internal JavaScript -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gemgala: {
+                            DEFAULT: '#03a874',
+                            dark: '#02865c',
+                            deep: '#026042',
+                            light: '#e6f6f1',
+                            muted: '#f0fdf8'
+                        }
+                    }
+                }
+            }
+        };
 
         document.querySelectorAll('.accordion-header').forEach(header => {
             header.addEventListener('click', () => {
@@ -346,84 +272,74 @@
                 icon?.classList.toggle('rotate-180');
             });
         });
-    </script>
-    <script>
-/**
- * Gemgala Image Lightbox / Pop-up Viewer
- * Automatically attaches to all images in .img-preview-box or .zoomable-img
- */
-document.addEventListener('DOMContentLoaded', () => {
-    // 1. Inject modal markup if not present
-    if (!document.getElementById('image-modal')) {
-        const modalHTML = `
-        <div id="image-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-slate-950/90 backdrop-blur-md p-4 transition-all duration-300 opacity-0">
-            <div class="relative max-w-5xl max-h-[92vh] w-full flex flex-col items-center justify-center" id="modal-content">
-                <button id="modal-close-btn" aria-label="Close image popup" class="absolute -top-12 right-0 sm:top-3 sm:right-3 bg-slate-900/90 hover:bg-gemgala text-white p-2.5 rounded-full border border-slate-700 shadow-xl focus:outline-none transition-all hover:scale-110 z-10">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
-                    </svg>
-                </button>
-                <div class="p-1 bg-gradient-to-tr from-gemgala to-emerald-300 rounded-2xl shadow-2xl">
-                    <img id="modal-img" src="" alt="Full view preview" class="max-h-[80vh] max-w-full rounded-xl border border-slate-800 object-contain bg-slate-900">
+
+        /**
+         * Gemgala Image Lightbox / Pop-up Viewer
+         * Automatically attaches to all images in .img-preview-box or .zoomable-img
+         */
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Inject modal markup if not present
+            if (!document.getElementById('image-modal')) {
+                const modalHTML = `
+                <div id="image-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-slate-950/90 backdrop-blur-md p-4 transition-all duration-300 opacity-0">
+                    <div class="relative max-w-5xl max-h-[92vh] w-full flex flex-col items-center justify-center" id="modal-content">
+                        <button id="modal-close-btn" aria-label="Close image popup" class="absolute -top-12 right-0 sm:top-3 sm:right-3 bg-slate-900/90 hover:bg-gemgala text-white p-2.5 rounded-full border border-slate-700 shadow-xl focus:outline-none transition-all hover:scale-110 z-10">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                        <div class="p-1 bg-gradient-to-tr from-gemgala to-emerald-300 rounded-2xl shadow-2xl">
+                            <img id="modal-img" src="" alt="Full view preview" class="max-h-[80vh] max-w-full rounded-xl border border-slate-800 object-contain bg-slate-900">
+                        </div>
+                        <p id="modal-caption" class="text-white text-center mt-3 font-semibold text-sm bg-slate-900/90 px-5 py-2 rounded-full border border-slate-700 shadow-md max-w-xl truncate"></p>
+                    </div>
                 </div>
-                <p id="modal-caption" class="text-white text-center mt-3 font-semibold text-sm bg-slate-900/90 px-5 py-2 rounded-full border border-slate-700 shadow-md max-w-xl truncate"></p>
-            </div>
-        </div>
-        `;
-        document.body.insertAdjacentHTML('beforeend', modalHTML);
-    }
+                `;
+                document.body.insertAdjacentHTML('beforeend', modalHTML);
+            }
 
-    const modal = document.getElementById('image-modal');
-    const modalImg = document.getElementById('modal-img');
-    const modalCaption = document.getElementById('modal-caption');
-    const closeBtn = document.getElementById('modal-close-btn');
+            const modal = document.getElementById('image-modal');
+            const modalImg = document.getElementById('modal-img');
+            const modalCaption = document.getElementById('modal-caption');
+            const closeBtn = document.getElementById('modal-close-btn');
 
-    function openModal(src, altText) {
-        modalImg.src = src;
-        modalCaption.textContent = altText || 'Gemgala Image Guide Preview';
-        modal.classList.remove('hidden');
-        setTimeout(() => {
-            modal.classList.remove('opacity-0');
-        }, 10);
-        document.body.style.overflow = 'hidden';
-    }
+            function openModal(src, altText) {
+                modalImg.src = src;
+                modalCaption.textContent = altText || 'Gemgala Image Guide Preview';
+                modal.classList.remove('hidden');
+                setTimeout(() => modal.classList.remove('opacity-0'), 10);
+                document.body.style.overflow = 'hidden';
+            }
 
-    function closeModal() {
-        modal.classList.add('opacity-0');
-        setTimeout(() => {
-            modal.classList.add('hidden');
-            modalImg.src = '';
-            document.body.style.overflow = '';
-        }, 300);
-    }
+            function closeModal() {
+                modal.classList.add('opacity-0');
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                    modalImg.src = '';
+                    document.body.style.overflow = '';
+                }, 300);
+            }
 
-    // Attach click listener to all images inside .img-preview-box or with class .zoomable-img
-    const images = document.querySelectorAll('.img-preview-box img, img.zoomable-img');
-    images.forEach(img => {
-        img.classList.add('zoomable-img');
-        img.removeAttribute('title'); // Remove native ugly browser tooltip popup
-        img.addEventListener('click', (e) => {
-            e.preventDefault();
-            openModal(img.src, img.alt);
+            const images = document.querySelectorAll('.img-preview-box img, img.zoomable-img');
+            images.forEach(img => {
+                img.classList.add('zoomable-img');
+                img.removeAttribute('title');
+                img.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    openModal(img.src, img.alt);
+                });
+            });
+
+            if (closeBtn) closeBtn.addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeModal();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+            });
         });
-    });
-
-    if (closeBtn) closeBtn.addEventListener('click', closeModal);
-    modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            closeModal();
-        }
-    });
-
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
-            closeModal();
-        }
-    });
-});
-
     </script>
 </body>
 
 </html>
-

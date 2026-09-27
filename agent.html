@@ -1,97 +1,18 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Become a Gemgala Agent | Agency Commission Guide</title>
+    <title>Gemgala Agent Guide | How Gemgala Agency System & Commission Work</title>
     <meta name="description"
-        content="Learn how the Gemgala agent system works, how invitations and commission ratios are calculated, and how to start building your Gemgala network.">
-
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        gemgala: {
-                            DEFAULT: '#03a874',
-                            dark: '#02865c',
-                            deep: '#026042',
-                            light: '#e6f6f1',
-                            muted: '#f0fdf8'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+        content="Learn how to become a Gemgala Agent, invite users, build your team network, and understand the agency commission structure.">
 
     <!-- Custom Stylesheet -->
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
-
-    <!-- Floating Rounded Centered Navbar -->
-    <header class="fixed top-4 inset-x-0 z-50 max-w-6xl mx-auto px-4">
-        <nav class="floating-navbar px-6 py-3 flex justify-between items-center transition-all duration-300">
-            <a href="index.html" class="flex items-center space-x-3 group">
-                <img src="Gemgala logo.webp" alt="Gemgala Logo"
-                    class="w-9 h-9 object-contain rounded-xl shadow-md group-hover:scale-105 transition-transform">
-                <span
-                    class="font-extrabold text-xl tracking-tight text-slate-900 group-hover:text-gemgala transition-colors">Gemgala</span>
-            </a>
-
-            <div class="hidden lg:flex space-x-6 items-center">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="registration.html" class="nav-link">Registration</a>
-                <a href="host.html" class="nav-link">Host Guide</a>
-                <a href="agent.html" class="nav-link active">Agent Guide</a>
-                <a href="earn.html" class="nav-link">Earnings</a>
-                <a href="withdrawal.html" class="nav-link">Withdrawal</a>
-                <a href="tutorials.html" class="nav-link">Tutorials</a>
-            </div>
-
-            <div class="hidden lg:block">
-                <a href="registration.html" class="btn-glass px-6 py-2.5 rounded-full font-bold text-sm">Join Now</a>
-            </div>
-
-            <div class="lg:hidden flex items-center">
-                <button id="mobile-menu-btn" class="p-2 text-slate-700 hover:text-gemgala focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
-            </div>
-        </nav>
-
-        <div id="mobile-menu"
-            class="hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
-            <a href="index.html"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
-            <a href="registration.html"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
-            <a href="host.html" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host
-                Guide</a>
-            <a href="agent.html" class="block px-4 py-2.5 rounded-xl bg-gemgala-light text-gemgala font-bold">Agent
-                Guide</a>
-            <a href="earn.html"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
-            <a href="withdrawal.html"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Withdrawal</a>
-            <a href="tutorials.html"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Tutorials</a>
-            <a href="registration.html" class="block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Become a
-                Gemgala Agent</a>
-        </div>
-    </header>
 
     <!-- Hero Section -->
     <section
@@ -109,7 +30,7 @@
                 Becoming an agent is the alternative way you can earn on Gemgala. Invite other users and build your own
                 team around the world.
             </p>
-            <a href="earn.html" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
+            <a href="/earn" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
                 Learn More
             </a>
         </div>
@@ -181,7 +102,7 @@
                 <div class="bg-white p-8 rounded-3xl border border-emerald-100 shadow-sm flex items-start gap-4">
                     <div
                         class="w-12 h-12 bg-gemgala text-white font-extrabold text-xl rounded-full flex items-center justify-center flex-shrink-0">
-                        1</div>
+                        2</div>
                     <div>
                         <h3 class="font-bold text-lg text-slate-900 mb-2">Step 2</h3>
                         <p class="text-slate-600">Click &ldquo;Share&rdquo; to copy the link for you to share.</p>
@@ -191,8 +112,8 @@
 
             <!-- Clean floating image without white box background -->
             <div class="max-w-3xl mx-auto flex justify-center">
-                <img src="How to add new host.png" alt="How to invite new users to agency tutorial"
-                    class="hero-img-scaled rounded-2xl zoomable-img shadow-xl">
+                <img src="assets/images/how-to-add-new-host.png" alt="How to invite new users to agency tutorial" width="800" height="685"
+                    class="hero-img-scaled rounded-2xl zoomable-img shadow-xl" loading="lazy">
             </div>
         </div>
     </section>
@@ -203,7 +124,7 @@
             <h2 class="text-2xl font-bold text-slate-900 mb-3">How to Join Gemgala as Agent</h2>
             <p class="text-slate-600 mb-6">For the complete guide to join as an agent, please visit our registration
                 page right here &rarr;</p>
-            <a href="registration.html" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
+            <a href="/registration" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
                 Visit Registration Page &rarr;
             </a>
         </div>
@@ -318,9 +239,9 @@
 
             <!-- Commission Examples Section -->
             <div class="max-w-4xl mx-auto bg-slate-800 p-8 rounded-3xl border border-slate-700">
-                <h3 class="text-2xl font-bold text-white mb-4">Commission Examples & Network Calculation</h3>
+                <h3 class="text-2xl font-bold text-white mb-4">Commission Examples &amp; Network Calculation</h3>
                 <p class="text-slate-300 mb-8 leading-relaxed">
-                    According to the network hierarchy (Agent A with sub-agents B & C, and invitees D, E, F) and
+                    According to the network hierarchy (Agent A with sub-agents B &amp; C, and invitees D, E, F) and
                     following the formula, we determine the exact earnings:
                 </p>
 
@@ -377,7 +298,7 @@
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions</h2>
-                <p class="text-slate-600 text-lg">Agent Commission & Network Questions</p>
+                <p class="text-slate-600 text-lg">Agent Commission &amp; Network Questions</p>
             </div>
 
             <div class="space-y-4">
@@ -479,44 +400,31 @@
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
                 Join Gemgala through our referral, begin building your own team, and begin earning on your own terms.
             </p>
-            <a href="https://getblock.me/u/28002073"
+            <a href="https://getblock.me/u/28002073" target="_blank" rel="noopener noreferrer"
                 class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
                 Join Gemgala Now
             </a>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-                <div class="flex items-center space-x-3">
-                    <img src="Gemgala logo.webp" alt="Gemgala Logo" class="w-8 h-8 rounded-lg">
-                    <span class="font-bold text-xl text-white">Gemgala Agency Guide</span>
-                </div>
-                <div class="flex flex-wrap justify-center gap-6 text-sm">
-                    <a href="index.html" class="hover:text-emerald-400 transition-colors">Home</a>
-                    <a href="registration.html" class="hover:text-emerald-400 transition-colors">Registration</a>
-                    <a href="host.html" class="hover:text-emerald-400 transition-colors">Host Guide</a>
-                    <a href="agent.html" class="hover:text-emerald-400 transition-colors">Agent Guide</a>
-                    <a href="earn.html" class="hover:text-emerald-400 transition-colors">Earnings</a>
-                    <a href="withdrawal.html" class="hover:text-emerald-400 transition-colors">Withdrawal</a>
-                    <a href="tutorials.html" class="hover:text-emerald-400 transition-colors">Tutorials</a>
-                </div>
-            </div>
-            <div class="mt-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
-                &copy;
-                <script>document.write(new Date().getFullYear())</script> Gemgala Agency Guide. All rights reserved.
-                Official Agency Referral Guide.
-            </div>
-        </div>
-    </footer>
-
-    <!-- JavaScript -->
+    <!-- Internal JavaScript -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gemgala: {
+                            DEFAULT: '#03a874',
+                            dark: '#02865c',
+                            deep: '#026042',
+                            light: '#e6f6f1',
+                            muted: '#f0fdf8'
+                        }
+                    }
+                }
+            }
+        };
 
         document.querySelectorAll('.accordion-header').forEach(header => {
             header.addEventListener('click', () => {
@@ -534,82 +442,72 @@
                 icon?.classList.toggle('rotate-180');
             });
         });
-    </script>
-    <script>
-/**
- * Gemgala Image Lightbox / Pop-up Viewer
- * Automatically attaches to all images in .img-preview-box or .zoomable-img
- */
-document.addEventListener('DOMContentLoaded', () => {
-    // 1. Inject modal markup if not present
-    if (!document.getElementById('image-modal')) {
-        const modalHTML = `
-        <div id="image-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-slate-950/90 backdrop-blur-md p-4 transition-all duration-300 opacity-0">
-            <div class="relative max-w-5xl max-h-[92vh] w-full flex flex-col items-center justify-center" id="modal-content">
-                <button id="modal-close-btn" aria-label="Close image popup" class="absolute -top-12 right-0 sm:top-3 sm:right-3 bg-slate-900/90 hover:bg-gemgala text-white p-2.5 rounded-full border border-slate-700 shadow-xl focus:outline-none transition-all hover:scale-110 z-10">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
-                    </svg>
-                </button>
-                <div class="p-1 bg-gradient-to-tr from-gemgala to-emerald-300 rounded-2xl shadow-2xl">
-                    <img id="modal-img" src="" alt="Full view preview" class="max-h-[80vh] max-w-full rounded-xl border border-slate-800 object-contain bg-slate-900">
+
+        /**
+         * Gemgala Image Lightbox / Pop-up Viewer
+         * Automatically attaches to all images in .img-preview-box or .zoomable-img
+         */
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!document.getElementById('image-modal')) {
+                const modalHTML = `
+                <div id="image-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-slate-950/90 backdrop-blur-md p-4 transition-all duration-300 opacity-0">
+                    <div class="relative max-w-5xl max-h-[92vh] w-full flex flex-col items-center justify-center" id="modal-content">
+                        <button id="modal-close-btn" aria-label="Close image popup" class="absolute -top-12 right-0 sm:top-3 sm:right-3 bg-slate-900/90 hover:bg-gemgala text-white p-2.5 rounded-full border border-slate-700 shadow-xl focus:outline-none transition-all hover:scale-110 z-10">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                        <div class="p-1 bg-gradient-to-tr from-gemgala to-emerald-300 rounded-2xl shadow-2xl">
+                            <img id="modal-img" src="" alt="Full view preview" class="max-h-[80vh] max-w-full rounded-xl border border-slate-800 object-contain bg-slate-900">
+                        </div>
+                        <p id="modal-caption" class="text-white text-center mt-3 font-semibold text-sm bg-slate-900/90 px-5 py-2 rounded-full border border-slate-700 shadow-md max-w-xl truncate"></p>
+                    </div>
                 </div>
-                <p id="modal-caption" class="text-white text-center mt-3 font-semibold text-sm bg-slate-900/90 px-5 py-2 rounded-full border border-slate-700 shadow-md max-w-xl truncate"></p>
-            </div>
-        </div>
-        `;
-        document.body.insertAdjacentHTML('beforeend', modalHTML);
-    }
+                `;
+                document.body.insertAdjacentHTML('beforeend', modalHTML);
+            }
 
-    const modal = document.getElementById('image-modal');
-    const modalImg = document.getElementById('modal-img');
-    const modalCaption = document.getElementById('modal-caption');
-    const closeBtn = document.getElementById('modal-close-btn');
+            const modal = document.getElementById('image-modal');
+            const modalImg = document.getElementById('modal-img');
+            const modalCaption = document.getElementById('modal-caption');
+            const closeBtn = document.getElementById('modal-close-btn');
 
-    function openModal(src, altText) {
-        modalImg.src = src;
-        modalCaption.textContent = altText || 'Gemgala Image Guide Preview';
-        modal.classList.remove('hidden');
-        setTimeout(() => {
-            modal.classList.remove('opacity-0');
-        }, 10);
-        document.body.style.overflow = 'hidden';
-    }
+            function openModal(src, altText) {
+                modalImg.src = src;
+                modalCaption.textContent = altText || 'Gemgala Image Guide Preview';
+                modal.classList.remove('hidden');
+                setTimeout(() => modal.classList.remove('opacity-0'), 10);
+                document.body.style.overflow = 'hidden';
+            }
 
-    function closeModal() {
-        modal.classList.add('opacity-0');
-        setTimeout(() => {
-            modal.classList.add('hidden');
-            modalImg.src = '';
-            document.body.style.overflow = '';
-        }, 300);
-    }
+            function closeModal() {
+                modal.classList.add('opacity-0');
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                    modalImg.src = '';
+                    document.body.style.overflow = '';
+                }, 300);
+            }
 
-    // Attach click listener to all images inside .img-preview-box or with class .zoomable-img
-    const images = document.querySelectorAll('.img-preview-box img, img.zoomable-img');
-    images.forEach(img => {
-        img.classList.add('zoomable-img');
-        img.removeAttribute('title'); // Remove native ugly browser tooltip popup
-        img.addEventListener('click', (e) => {
-            e.preventDefault();
-            openModal(img.src, img.alt);
+            const images = document.querySelectorAll('.img-preview-box img, img.zoomable-img');
+            images.forEach(img => {
+                img.classList.add('zoomable-img');
+                img.removeAttribute('title');
+                img.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    openModal(img.src, img.alt);
+                });
+            });
+
+            if (closeBtn) closeBtn.addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeModal();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+            });
         });
-    });
-
-    if (closeBtn) closeBtn.addEventListener('click', closeModal);
-    modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            closeModal();
-        }
-    });
-
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
-            closeModal();
-        }
-    });
-});
-
     </script>
 </body>
 
