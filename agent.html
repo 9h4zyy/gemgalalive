@@ -1,23 +1,53 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!-- ==========================================================================
+     Gemgala Agent Guide Page Snippet untuk Elementor HTML Widget
+     ========================================================================== -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemgala Agent Guide | How Gemgala Agency System & Commission Work</title>
-    <meta name="description"
-        content="Learn how to become a Gemgala Agent, invite users, build your team network, and understand the agency commission structure.">
-
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
-
-    <!-- Hero Section -->
+<!-- Hero Section -->
     <section
         class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-slate-900 via-emerald-950 to-slate-900 text-white">
         <div class="gradient-hero-overlay"></div>
+
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-emerald size-blob-xl pos-blob-hero-left"></div>
+            <div class="ornament-blob ornament-blob-cyan size-blob-lg pos-blob-hero-right"></div>
+
+            <!-- Floating Emerald Gem Crystal -->
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-lg" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(3, 168, 116, 0.22)" stroke="#34d399"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#6ee7b7" stroke-width="1.5"
+                    stroke-linejoin="round" />
+                <path d="M12 6L24 44M36 6L24 44" stroke="rgba(52, 211, 153, 0.4)" stroke-width="1"
+                    stroke-dasharray="2 2" />
+            </svg>
+
+            <!-- Floating Gold Gem Crystal -->
+            <svg class="ornament-gem-alt pos-hero-gem-2 size-gem-md" viewBox="0 0 48 48" fill="none">
+                <path d="M14 6L6 18L24 42L42 18L34 6H14Z" fill="rgba(251, 191, 36, 0.22)" stroke="#fbbf24"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M14 6L24 18M34 6L24 18M6 18H42M24 18V42" stroke="#fef08a" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+
+            <!-- Sparkling Stars -->
+            <svg class="ornament-sparkle pos-hero-sparkle-1 size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-sparkle pos-hero-sparkle-2 size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+            <svg class="ornament-sparkle pos-hero-sparkle-3 size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#06b6d4" />
+            </svg>
+        </div>
+
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
             <span
                 class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-500/30">
@@ -30,22 +60,23 @@
                 Becoming an agent is the alternative way you can earn on Gemgala. Invite other users and build your own
                 team around the world.
             </p>
-            <a href="/earn" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
+            <a href="#earning-section" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
                 Learn More
             </a>
         </div>
     </section>
 
     <!-- Earning Section -->
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="earning-section" class="py-20 bg-white pattern-dot-grid relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">How Can an Agent Earn?</h2>
                 <p class="text-slate-600 text-lg">There are two ways a Gemgala can earn without too much hassle</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                <div class="bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
+                <div
+                    class="card-interactive-gem bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
                     <div
                         class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -54,14 +85,15 @@
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Card 1: Invite Rewards</h3>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Invite Rewards</h3>
                     <p class="text-slate-600 leading-relaxed">
                         Every time you successfully invite new users, you will receive 10.000 Gems or $1, and even more
                         every time they earn on their own.
                     </p>
                 </div>
 
-                <div class="bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
+                <div
+                    class="card-interactive-gem bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
                     <div
                         class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -70,7 +102,7 @@
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Card 2: Gold Coin Agency</h3>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Gold Coin Agency</h3>
                     <p class="text-slate-600 leading-relaxed">
                         An agent can also become an official coin seller agency, earning commission for every top-up.
                     </p>
@@ -89,7 +121,8 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
-                <div class="bg-white p-8 rounded-3xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                <div
+                    class="step-connector-line card-interactive-gem bg-white p-8 rounded-3xl border border-emerald-100 shadow-sm flex items-start gap-4">
                     <div
                         class="w-12 h-12 bg-gemgala text-white font-extrabold text-xl rounded-full flex items-center justify-center flex-shrink-0">
                         1</div>
@@ -99,7 +132,8 @@
                     </div>
                 </div>
 
-                <div class="bg-white p-8 rounded-3xl border border-emerald-100 shadow-sm flex items-start gap-4">
+                <div
+                    class="card-interactive-gem bg-white p-8 rounded-3xl border border-emerald-100 shadow-sm flex items-start gap-4">
                     <div
                         class="w-12 h-12 bg-gemgala text-white font-extrabold text-xl rounded-full flex items-center justify-center flex-shrink-0">
                         2</div>
@@ -112,7 +146,8 @@
 
             <!-- Clean floating image without white box background -->
             <div class="max-w-3xl mx-auto flex justify-center">
-                <img src="assets/images/how-to-add-new-host.png" alt="How to invite new users to agency tutorial" width="800" height="685"
+                <img src="https://gemgalalive.com/wp-content/uploads/2026/09/How-to-add-new-host.png"
+                    alt="How to invite new users to agency tutorial" width="800" height="685"
                     class="hero-img-scaled rounded-2xl zoomable-img shadow-xl" loading="lazy">
             </div>
         </div>
@@ -123,9 +158,9 @@
         <div class="max-w-4xl mx-auto px-4">
             <h2 class="text-2xl font-bold text-slate-900 mb-3">How to Join Gemgala as Agent</h2>
             <p class="text-slate-600 mb-6">For the complete guide to join as an agent, please visit our registration
-                page right here &rarr;</p>
+                page <a href="/registration" class="text-gemgala font-bold underline">right here &rarr;</a></p>
             <a href="/registration" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
-                Visit Registration Page &rarr;
+                Go to Registration Page
             </a>
         </div>
     </section>
@@ -239,10 +274,17 @@
 
             <!-- Commission Examples Section -->
             <div class="max-w-4xl mx-auto bg-slate-800 p-8 rounded-3xl border border-slate-700">
-                <h3 class="text-2xl font-bold text-white mb-4">Commission Examples &amp; Network Calculation</h3>
+                <h3 class="text-2xl font-bold text-white mb-4">Commission Examples</h3>
+
+                <!-- Commission Hierarchy Network Diagram -->
+                <div class="agent-tree-card flex justify-center items-center mx-auto my-8 max-w-lg sm:max-w-xl overflow-hidden rounded-2xl sm:rounded-3xl border border-emerald-500/30 shadow-2xl bg-black">
+                    <img src="https://gemgalalive.com/wp-content/uploads/2026/09/Gmabar1.png"
+                        alt="Gemgala Agent Commission Hierarchy Tree and Ratio Calculation Structure" width="600"
+                        height="400" class="agent-tree-img zoomable-img block mx-auto w-full h-auto rounded-2xl sm:rounded-3xl object-contain" loading="lazy">
+                </div>
+
                 <p class="text-slate-300 mb-8 leading-relaxed">
-                    According to the network hierarchy (Agent A with sub-agents B &amp; C, and invitees D, E, F) and
-                    following the formula, we determine the exact earnings:
+                    According to the image above, and if follow the formula, we can determine that:
                 </p>
 
                 <div class="space-y-6 bg-slate-900 p-6 rounded-2xl border border-slate-700 text-sm">
@@ -298,7 +340,6 @@
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions</h2>
-                <p class="text-slate-600 text-lg">Agent Commission &amp; Network Questions</p>
             </div>
 
             <div class="space-y-4">
@@ -394,8 +435,29 @@
     </section>
 
     <!-- Bottom CTA Banner Section -->
-    <section class="py-16 gradient-bg text-white">
-        <div class="max-w-5xl mx-auto px-4 text-center">
+    <section class="py-16 gradient-bg text-white relative overflow-hidden">
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-cyan size-blob-lg pos-blob-hero-right"></div>
+            <div class="ornament-blob ornament-blob-emerald size-blob-md pos-blob-hero-left"></div>
+            <svg class="ornament-sparkle pos-corner-sparkle-tr size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-sparkle pos-corner-sparkle-bl size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-sm" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(255, 255, 255, 0.15)" stroke="#ffffff"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#ffffff" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
             <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Start Your Gemgala Agency Journey</h2>
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
                 Join Gemgala through our referral, begin building your own team, and begin earning on your own terms.
@@ -509,6 +571,3 @@
             });
         });
     </script>
-</body>
-
-</html>

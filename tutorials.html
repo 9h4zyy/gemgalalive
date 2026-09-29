@@ -1,23 +1,47 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemgala Tutorials | Step-by-Step Guides for Registration, Host, Agent & Withdrawal</title>
-    <meta name="description"
-        content="Explore all Gemgala tutorials in one place: registration, face verification, host guide, agent system, commission calculation, and MetWallet withdrawal.">
-
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
-
-    <!-- Hero Section -->
+<!-- ==========================================================================
+     Gemgala Tutorials Page Snippet untuk Elementor HTML Widget
+     ========================================================================== -->
+<!-- Hero Section -->
     <section
         class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-emerald-50/70 via-white to-slate-50">
         <div class="gradient-hero-overlay"></div>
+
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-emerald size-blob-xl pos-blob-hero-left"></div>
+            <div class="ornament-blob ornament-blob-gold size-blob-lg pos-blob-hero-right"></div>
+
+            <!-- Floating Emerald Gem Crystal -->
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-lg" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(3, 168, 116, 0.18)" stroke="#03a874"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#34d399" stroke-width="1.5"
+                    stroke-linejoin="round" />
+                <path d="M12 6L24 44M36 6L24 44" stroke="rgba(3, 168, 116, 0.4)" stroke-width="1"
+                    stroke-dasharray="2 2" />
+            </svg>
+
+            <!-- Floating Gold Gem Crystal -->
+            <svg class="ornament-gem-alt pos-hero-gem-2 size-gem-md" viewBox="0 0 48 48" fill="none">
+                <path d="M14 6L6 18L24 42L42 18L34 6H14Z" fill="rgba(251, 191, 36, 0.2)" stroke="#fbbf24"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M14 6L24 18M34 6L24 18M6 18H42M24 18V42" stroke="#fef08a" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+
+            <!-- Sparkling Stars -->
+            <svg class="ornament-sparkle pos-hero-sparkle-1 size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-sparkle pos-hero-sparkle-2 size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+        </div>
+
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
             <span
                 class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-100/80 text-gemgala font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-200">
@@ -35,49 +59,50 @@
     </section>
 
     <!-- Tutorials Cards Section -->
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <section class="py-20 bg-white pattern-dot-grid relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <!-- Registration Tutorial Card -->
                 <div
-                    class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    class="card-interactive-gem bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
                     <div>
                         <div class="img-preview-box mb-6">
-                            <img src="assets/images/how-to-join-gemgala-app.png" alt="Registration tutorial thumbnail" width="1600" height="685"
-                                class="w-full h-36 object-cover rounded-lg zoomable-img" loading="lazy">
+                            <img src="https://gemgalalive.com/wp-content/uploads/2026/09/gemgala-registration-steps.png" alt="Registration tutorial thumbnail"
+                                width="1600" height="685" class="w-full h-44 object-cover rounded-xl zoomable-img"
+                                loading="lazy">
                         </div>
                         <h3 class="text-2xl font-bold text-slate-900 mb-3">Gemgala Registration Tutorial</h3>
                         <p class="text-slate-600 leading-relaxed mb-6">
-                            Learn how to download Gemgala, register using email, phone, or Google, and complete your
-                            initial account information.
+                            Learn how to download Gemgala, register using email, phone, or Google, and complete your initial account information.
                         </p>
                     </div>
-                    <a href="/registration" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
+                    <a href="/registration" class="btn-glass text-center py-3.5 px-6 rounded-xl font-bold text-sm">
                         Read Tutorial Page &rarr;
                     </a>
                 </div>
 
-                <!-- Invite New User Card -->
+                <!-- Invite a New User Card -->
                 <div
-                    class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    class="card-interactive-gem bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
                     <div>
                         <div class="img-preview-box mb-6">
-                            <img src="assets/images/how-to-add-new-host.png" alt="How to invite new user thumbnail" width="800" height="685"
-                                class="w-full h-36 object-cover rounded-lg zoomable-img" loading="lazy">
+                            <img src="https://gemgalalive.com/wp-content/uploads/2026/09/How-to-add-new-host.png" alt="How to invite new user thumbnail"
+                                width="800" height="685" class="w-full h-44 object-cover rounded-xl zoomable-img"
+                                loading="lazy">
                         </div>
                         <h3 class="text-2xl font-bold text-slate-900 mb-3">How to Invite New Users</h3>
                         <p class="text-slate-600 leading-relaxed mb-6">
-                            Learn how to invite new users as an agent to earn various rewards on Gemgala.
+                            Learn how to invite new users as an agent to earn various rewards on Gemgala
                         </p>
                     </div>
-                    <a href="/agent" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
+                    <a href="/agent" class="btn-glass text-center py-3.5 px-6 rounded-xl font-bold text-sm">
                         View Agent Guide Page &rarr;
                     </a>
                 </div>
 
                 <!-- Commission Guide Card -->
                 <div
-                    class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    class="card-interactive-gem bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
                     <div>
                         <div
                             class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
@@ -89,56 +114,33 @@
                         </div>
                         <h3 class="text-2xl font-bold text-slate-900 mb-3">Gemgala Agency Commission Guide</h3>
                         <p class="text-slate-600 leading-relaxed mb-6">
-                            Understand the 30-day achievement system, commission ratios, invitee activity, and the
-                            example commission formula shown in the agency documentation.
+                            Understand the 30-day achievement system, commission ratios, invitee activity, and the example commission formula shown in the agency documentation.
                         </p>
                     </div>
-                    <a href="/agent" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
-                        View Agent Guide &rarr;
+                    <a href="/agent" class="btn-glass text-center py-3.5 px-6 rounded-xl font-bold text-sm">
+                        View Commission Guide &rarr;
                     </a>
                 </div>
 
                 <!-- Host & Agent Earnings Card -->
                 <div
-                    class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    class="card-interactive-gem bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
                     <div>
                         <div
                             class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
                             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
                                 </path>
                             </svg>
                         </div>
                         <h3 class="text-2xl font-bold text-slate-900 mb-3">Host &amp; Agent Earnings</h3>
                         <p class="text-slate-600 leading-relaxed mb-6">
-                            Learn two models for users interested in earning through Gemgala: host activity and the
-                            agent invitation system.
+                            Learn two models for users interested in earning through Gemgala: host activity and the agent invitation system.
                         </p>
                     </div>
-                    <a href="/earn" class="btn-glass text-center py-3 px-6 rounded-xl font-bold text-sm">
-                        Learn How Earnings Work &rarr;
-                    </a>
-                </div>
-
-                <!-- Withdrawal Tutorial Card -->
-                <div
-                    class="bg-emerald-50/50 rounded-3xl p-8 border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all lg:col-span-2">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center mb-6">
-                        <div class="img-preview-box">
-                            <img src="assets/images/how-to-bind-wallet-to-withdraw.png" alt="Withdrawal tutorial thumbnail" width="1600" height="685"
-                                class="w-full h-36 object-cover rounded-lg zoomable-img" loading="lazy">
-                        </div>
-                        <div>
-                            <h3 class="text-2xl font-bold text-slate-900 mb-3">Gemgala Withdrawal Guide</h3>
-                            <p class="text-slate-600 leading-relaxed">
-                                Learn how to connect MetWallet to Gemgala for withdrawal. Follow the step-by-step
-                                Gemgala wallet binding tutorial.
-                            </p>
-                        </div>
-                    </div>
-                    <a href="/withdrawal" class="btn-glass text-center py-3.5 px-6 rounded-xl font-bold text-sm">
-                        View Withdrawal Guide Page &rarr;
+                    <a href="/earn" class="btn-glass text-center py-3.5 px-6 rounded-xl font-bold text-sm">
+                        Learn How Gemgala Earnings Work &rarr;
                     </a>
                 </div>
             </div>
@@ -150,7 +152,6 @@
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions</h2>
-                <p class="text-slate-600 text-lg">General Tutorial Directory Questions</p>
             </div>
 
             <div class="space-y-4">
@@ -246,8 +247,29 @@
     </section>
 
     <!-- Bottom CTA Banner Section -->
-    <section class="py-16 gradient-bg text-white">
-        <div class="max-w-5xl mx-auto px-4 text-center">
+    <section class="py-16 gradient-bg text-white relative overflow-hidden">
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-gold size-blob-lg pos-blob-hero-right"></div>
+            <div class="ornament-blob ornament-blob-emerald size-blob-md pos-blob-hero-left"></div>
+            <svg class="ornament-sparkle pos-corner-sparkle-tr size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+            <svg class="ornament-sparkle pos-corner-sparkle-bl size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-sm" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(255, 255, 255, 0.15)" stroke="#ffffff"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#ffffff" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
             <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Ready to Start?</h2>
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
                 Use our referral link to join Gemgala, then return to these tutorials whenever you need help with the
@@ -362,6 +384,3 @@
             });
         });
     </script>
-</body>
-
-</html>

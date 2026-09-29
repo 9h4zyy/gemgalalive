@@ -1,52 +1,76 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemgala Earning Guide | Host Tasks, Gifts, and Agent Commissions</title>
-    <meta name="description"
-        content="Learn how Gemgala Host earnings and Agent commissions work, compare host vs agent income pathways, and find out how to withdraw your Gems.">
-
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
-
-    <!-- Hero Section -->
+<!-- ==========================================================================
+     Gemgala Earning Guide Page Snippet untuk Elementor HTML Widget
+     ========================================================================== -->
+<!-- Hero Section -->
     <section
         class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-emerald-50/70 via-white to-slate-50">
         <div class="gradient-hero-overlay"></div>
+
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-emerald size-blob-xl pos-blob-hero-left"></div>
+            <div class="ornament-blob ornament-blob-gold size-blob-lg pos-blob-hero-right"></div>
+
+            <!-- Floating Emerald Gem Crystal -->
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-lg" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(3, 168, 116, 0.18)" stroke="#03a874"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#34d399" stroke-width="1.5"
+                    stroke-linejoin="round" />
+                <path d="M12 6L24 44M36 6L24 44" stroke="rgba(3, 168, 116, 0.4)" stroke-width="1"
+                    stroke-dasharray="2 2" />
+            </svg>
+
+            <!-- Floating Gold Gem Crystal -->
+            <svg class="ornament-gem-alt pos-hero-gem-2 size-gem-md" viewBox="0 0 48 48" fill="none">
+                <path d="M14 6L6 18L24 42L42 18L34 6H14Z" fill="rgba(251, 191, 36, 0.2)" stroke="#fbbf24"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M14 6L24 18M34 6L24 18M6 18H42M24 18V42" stroke="#fef08a" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+
+            <!-- Sparkling Stars -->
+            <svg class="ornament-sparkle pos-hero-sparkle-1 size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-sparkle pos-hero-sparkle-2 size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+        </div>
+
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
             <span
                 class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-100/80 text-gemgala font-bold text-xs uppercase tracking-wider mb-6 border border-emerald-200">
                 Gemgala Earning System
             </span>
             <h1 class="text-4xl sm:text-5xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-6">
-                <span class="gradient-text">Gemgala Host Earnings &amp; Withdrawal Guide</span>
+                How Can You Earn on <span class="gradient-text">Gemgala?</span>
             </h1>
             <p class="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed max-w-2xl mx-auto">
-                Learn how Gemgala Host earnings work and how to withdraw Gems with ease.
+                Gemgala provides two earnings paths free for anyone to choose.
             </p>
             <a href="#earning-path" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
-                View Earning Sources
+                Choose Your Path
             </a>
         </div>
     </section>
 
     <!-- Earning Path Section -->
-    <section id="earning-path" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="earning-path" class="py-20 bg-white pattern-dot-grid relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Gemgala Earning Sources</h2>
-                <p class="text-slate-600 text-lg">Hosts can earn through gifts, daily tasks, minigames, and events.</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Choose Your Gemgala Path</h2>
+                <p class="text-slate-600 text-lg">Join through our agency and decide whether you want to participate as a host, an agent, or both.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
                 <!-- Card 1: Host -->
                 <div
-                    class="bg-emerald-50/60 p-8 md:p-10 rounded-3xl border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
+                    class="card-interactive-gem bg-emerald-50/60 p-8 md:p-10 rounded-3xl border border-emerald-100 flex flex-col justify-between hover:shadow-xl transition-all">
                     <div>
                         <div
                             class="w-14 h-14 bg-gemgala text-white font-extrabold text-2xl rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
@@ -56,15 +80,15 @@
                                 </path>
                             </svg>
                         </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-4">Gift Rewards &amp; Daily Tasks</h3>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-4">Earn as a Gemgala Host</h3>
                         <ul class="space-y-3 text-slate-700 font-medium mb-8">
                             <li class="flex items-center gap-3">
                                 <span class="w-2.5 h-2.5 rounded-full bg-gemgala"></span>
-                                Gift rewards from users all over the world
+                                a. Earn from gifts
                             </li>
                             <li class="flex items-center gap-3">
                                 <span class="w-2.5 h-2.5 rounded-full bg-gemgala"></span>
-                                Daily tasks for hundreds of thousands of Coins
+                                b. Earn from completing daily tasks
                             </li>
                         </ul>
                     </div>
@@ -75,7 +99,13 @@
 
                 <!-- Card 2: Agent -->
                 <div
-                    class="bg-gradient-to-br from-slate-900 to-emerald-950 text-white p-8 md:p-10 rounded-3xl border border-emerald-800 flex flex-col justify-between shadow-xl">
+                    class="card-interactive-gem bg-gradient-to-br from-slate-900 to-emerald-950 text-white p-8 md:p-10 rounded-3xl border border-emerald-800 flex flex-col justify-between shadow-xl relative overflow-hidden">
+                    <svg class="ornament-sparkle pos-corner-sparkle-tr size-sparkle-sm" viewBox="0 0 24 24" fill="none"
+                        aria-hidden="true">
+                        <path
+                            d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                            fill="#34d399" />
+                    </svg>
                     <div>
                         <div
                             class="w-14 h-14 bg-gemgala text-white font-extrabold text-2xl rounded-2xl flex items-center justify-center mb-6 shadow-md">
@@ -84,15 +114,15 @@
                                     d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
                             </svg>
                         </div>
-                        <h3 class="text-2xl font-bold text-white mb-4">Minigames &amp; Events</h3>
+                        <h3 class="text-2xl font-bold text-white mb-4">Earn as a Gemgala Agent</h3>
                         <ul class="space-y-3 text-emerald-100 font-medium mb-8">
                             <li class="flex items-center gap-3">
                                 <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-                                Join minigames and events for more earning opportunities
+                                a. Earn from inviting new users
                             </li>
                             <li class="flex items-center gap-3">
                                 <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-                                Explore the platform and stay active as a Gemgala Host
+                                b. Earn from becoming a coin seller
                             </li>
                         </ul>
                     </div>
@@ -155,12 +185,12 @@
     <!-- Earning Withdrawal Section -->
     <section class="py-16 bg-emerald-50/50 border-y border-emerald-100 text-center">
         <div class="max-w-4xl mx-auto px-4">
-            <h2 class="text-3xl font-extrabold text-slate-900 mb-4">Host Withdrawal Requirements</h2>
+            <h2 class="text-3xl font-extrabold text-slate-900 mb-4">Can You Withdraw Your Earnings?</h2>
             <p class="text-slate-600 text-lg mb-8">
-                For the complete guide to withdraw, please visit our tutorial page right here &rarr;
+                For the complete guide to withdraw, please visit our tutorial page <a href="/withdrawal" class="text-gemgala font-bold underline">right here &rarr;</a>
             </p>
             <a href="/withdrawal" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
-                View Withdrawal Guide &rarr;
+                Go to Withdrawal Page
             </a>
         </div>
     </section>
@@ -220,7 +250,7 @@
                     </button>
                     <div class="accordion-content px-6 bg-slate-50">
                         <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
-                            Agents may earn from either inviting new users and becoming a coin seller.
+                            Agents may earn from either inviting new users and becoming a coin seller
                         </p>
                     </div>
                 </div>
@@ -265,15 +295,36 @@
     </section>
 
     <!-- Bottom CTA Banner Section -->
-    <section class="py-16 gradient-bg text-white">
-        <div class="max-w-5xl mx-auto px-4 text-center">
-            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Have More Questions Regarding Gemgala Host &amp; Withdrawal?</h2>
+    <section class="py-16 gradient-bg text-white relative overflow-hidden">
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-gold size-blob-lg pos-blob-hero-right"></div>
+            <div class="ornament-blob ornament-blob-emerald size-blob-md pos-blob-hero-left"></div>
+            <svg class="ornament-sparkle pos-corner-sparkle-tr size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+            <svg class="ornament-sparkle pos-corner-sparkle-bl size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-sm" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(255, 255, 255, 0.15)" stroke="#ffffff"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#ffffff" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Ready to Explore Gemgala</h2>
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
-                Contact our team if you need help with Gemgala Host activities or the withdrawal process.
+                Create your account through our referral and choose the participation path that works for you.
             </p>
             <a href="https://getblock.me/u/28002073" target="_blank" rel="noopener noreferrer"
                 class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
-                Contact Our Team
+                Join Gemgala Now
             </a>
         </div>
     </section>
@@ -380,6 +431,3 @@
             });
         });
     </script>
-</body>
-
-</html>

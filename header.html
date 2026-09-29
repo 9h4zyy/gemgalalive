@@ -1,67 +1,69 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!-- ==========================================================================
+     Gemgala Header Snippet untuk Elementor HTML Widget
+     ========================================================================== -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Header - Gemgala</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body class="bg-slate-50 text-slate-800">
-
-    <!-- Floating Rounded Centered Navbar (Sticky/Fixed on Scroll) -->
-    <header class="fixed top-4 inset-x-0 z-50 max-w-6xl mx-auto px-4">
+<!-- Floating Rounded Centered Navbar (Sticky/Fixed on Scroll) -->
+    <header class="site-header fixed top-4 inset-x-0 z-50 max-w-6xl mx-auto px-4">
         <nav class="floating-navbar px-6 py-3 flex justify-between items-center transition-all duration-300">
-            <a href="/" class="flex items-center space-x-3 group">
-                <img src="assets/images/gemgala-logo.webp" alt="Gemgala Logo" width="300" height="300"
-                    class="w-9 h-9 object-contain rounded-xl shadow-md group-hover:scale-105 transition-transform"
-                    loading="eager">
-                <span
-                    class="font-extrabold text-xl tracking-tight text-slate-900 group-hover:text-gemgala transition-colors">Gemgala</span>
-            </a>
+            <!-- Brand Logo (Left) -->
+            <div class="nav-brand flex items-center flex-1 justify-start">
+                <a href="/" class="nav-logo-link flex items-center group">
+                    <img src="https://gemgalalive.com/wp-content/uploads/2026/09/logo-gemgala.png" alt="Gemgala Logo"
+                        width="120" height="40"
+                        class="nav-logo-img h-9 w-auto object-contain rounded-xl transition-transform group-hover:scale-105"
+                        loading="eager">
+                </a>
+            </div>
 
-            <div class="hidden lg:flex space-x-6 items-center">
+            <!-- Nav Links (Center) -->
+            <div class="nav-menu hidden lg:flex items-center justify-center space-x-6 shrink-0">
                 <a href="/" class="nav-link">Home</a>
                 <a href="/registration" class="nav-link">Registration</a>
-                <a href="/host" class="nav-link">Host Guide</a>
-                <a href="/agent" class="nav-link">Agent Guide</a>
+                <a href="/host" class="nav-link">Host</a>
+                <a href="/agent" class="nav-link">Agent</a>
                 <a href="/earn" class="nav-link">Earnings</a>
                 <a href="/withdrawal" class="nav-link">Withdrawal</a>
                 <a href="/tutorials" class="nav-link">Tutorials</a>
             </div>
 
-            <div class="hidden lg:block">
-                <a href="/registration" class="btn-glass px-6 py-2.5 rounded-full font-bold text-sm">Join Now</a>
-            </div>
-
-            <div class="lg:hidden flex items-center">
-                <button id="mobile-menu-btn" class="p-2 text-slate-700 hover:text-gemgala focus:outline-none" aria-label="Toggle navigation menu">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
+            <!-- Action Button & Mobile Toggle (Right) -->
+            <div class="nav-actions flex items-center flex-1 justify-end">
+                <div class="hidden lg:block">
+                    <a href="/registration"
+                        class="nav-cta-btn btn-glass px-6 py-2.5 rounded-full font-bold text-sm">Join Now</a>
+                </div>
+                <div class="lg:hidden flex items-center">
+                    <button id="mobile-menu-btn"
+                        class="nav-hamburger p-2 text-slate-700 hover:text-gemgala focus:outline-none"
+                        aria-label="Toggle navigation menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
             </div>
         </nav>
 
         <div id="mobile-menu"
-            class="hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
-            <a href="/" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
+            class="nav-mobile-dropdown hidden lg:hidden mt-2 bg-white/95 backdrop-blur-lg border border-emerald-100 rounded-3xl shadow-xl p-4 space-y-2">
+            <a href="/"
+                class="nav-mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Home</a>
             <a href="/registration"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
-            <a href="/host" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host
-                Guide</a>
-            <a href="/agent" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Agent
-                Guide</a>
+                class="nav-mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Registration</a>
+            <a href="/host"
+                class="nav-mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Host</a>
+            <a href="/agent"
+                class="nav-mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Agent</a>
             <a href="/earn"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
+                class="nav-mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Earnings</a>
             <a href="/withdrawal"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Withdrawal</a>
+                class="nav-mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Withdrawal</a>
             <a href="/tutorials"
-                class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Tutorials</a>
-            <a href="/registration" class="block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Join
-                Gemgala Now</a>
+                class="nav-mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-medium">Tutorials</a>
+            <a href="/registration"
+                class="nav-mobile-cta block text-center mt-3 btn-glass px-6 py-3 rounded-xl font-bold">Join Gemgala
+                Now</a>
         </div>
     </header>
 
@@ -83,12 +85,19 @@
             }
         };
 
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-        if (btn && menu) {
-            btn.addEventListener('click', () => menu.classList.toggle('hidden'));
-        }
+        (function () {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            if (btn && menu) {
+                btn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    menu.classList.toggle('hidden');
+                });
+                document.addEventListener('click', function (e) {
+                    if (!menu.contains(e.target) && !btn.contains(e.target)) {
+                        menu.classList.add('hidden');
+                    }
+                });
+            }
+        })();
     </script>
-</body>
-
-</html>

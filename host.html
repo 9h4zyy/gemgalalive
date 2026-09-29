@@ -1,26 +1,47 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemgala Host Guide | How to Become a Host & Earn Gems</title>
-    <meta name="description"
-        content="Learn how to become a Gemgala Host, start livestreaming, complete host tasks, receive gifts, and earn Gems.">
-
-    <!-- Critical Asset Preload -->
-    <link rel="preload" as="image" href="assets/images/live.webp">
-
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body class="bg-slate-50 text-slate-800 relative overflow-x-hidden pt-6">
-
-    <!-- Hero Section -->
+<!-- ==========================================================================
+     Gemgala Host Guide Page Snippet untuk Elementor HTML Widget
+     ========================================================================== -->
+<!-- Hero Section -->
     <section
         class="relative pt-36 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-gradient-to-b from-emerald-50/70 via-white to-slate-50">
         <div class="gradient-hero-overlay"></div>
+
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-emerald size-blob-xl pos-blob-hero-left"></div>
+            <div class="ornament-blob ornament-blob-gold size-blob-lg pos-blob-hero-right"></div>
+
+            <!-- Floating Emerald Gem Crystal -->
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-lg" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(3, 168, 116, 0.18)" stroke="#03a874"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#34d399" stroke-width="1.5"
+                    stroke-linejoin="round" />
+                <path d="M12 6L24 44M36 6L24 44" stroke="rgba(3, 168, 116, 0.4)" stroke-width="1"
+                    stroke-dasharray="2 2" />
+            </svg>
+
+            <!-- Floating Gold Gem Crystal -->
+            <svg class="ornament-gem-alt pos-hero-gem-2 size-gem-md" viewBox="0 0 48 48" fill="none">
+                <path d="M14 6L6 18L24 42L42 18L34 6H14Z" fill="rgba(251, 191, 36, 0.2)" stroke="#fbbf24"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M14 6L24 18M34 6L24 18M6 18H42M24 18V42" stroke="#fef08a" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+
+            <!-- Sparkling Stars -->
+            <svg class="ornament-sparkle pos-hero-sparkle-1 size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-sparkle pos-hero-sparkle-2 size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+        </div>
+
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-7 text-center lg:text-left">
@@ -29,20 +50,20 @@
                         Gemgala Host Program
                     </span>
                     <h1 class="text-4xl sm:text-5xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-6">
-                        Become a <span class="gradient-text">Gemgala Host and Start Livestreaming, Partying, and Earning</span>
+                        Become a <span class="gradient-text">Gemgala Host</span>
                     </h1>
                     <p class="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed max-w-2xl">
-                        Gemgala Host allows you to connect with people, create meaningful interactions, and earn Gems
-                        through livestream activities, gifts, and rewarding host tasks.
+                        The Gemgala host is the most popular way to participate in the platform, it’s where you can complete daily tasks, receive gifts, and start earning.
                     </p>
-                    <a href="/earn" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
-                        Become a Gemgala Host
+                    <a href="#earning-section" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
+                        Learn More
                     </a>
                 </div>
 
                 <!-- Clean Image without white background pillarboxing -->
                 <div class="lg:col-span-5 flex justify-center">
-                    <img src="assets/images/live.webp" alt="Gemgala Host Livestreaming" width="1242" height="2688"
+                    <img src="https://gemgalalive.com/wp-content/uploads/2026/09/gemgala-live-stream-scaled.webp"
+                        alt="Gemgala Host Livestreaming" width="1242" height="2688"
                         class="hero-img-scaled rounded-2xl zoomable-img shadow-2xl" loading="eager">
                 </div>
             </div>
@@ -50,15 +71,16 @@
     </section>
 
     <!-- Earning Section -->
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="earning-section" class="py-20 bg-white pattern-dot-grid relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Gemgala Host Benefits</h2>
-                <p class="text-slate-600 text-lg">Connect, interact, and earn through different host activities.</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">How Do Gemgala Hosts Earn?</h2>
+                <p class="text-slate-600 text-lg">Two main sources of Gems for hosts</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                <div class="bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
+                <div
+                    class="card-interactive-gem bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
                     <div
                         class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -67,14 +89,14 @@
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Make Friends &amp; Build Your Audience</h3>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Receive Gifts</h3>
                     <p class="text-slate-600 leading-relaxed">
-                        Meet new friends globally, build your own audience, and enjoy flexible participation
-                        opportunities on Gemgala.
+                        During live, party, and mini games hosts can earn various gifts that will automatically converted to Diamonds
                     </p>
                 </div>
 
-                <div class="bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
+                <div
+                    class="card-interactive-gem bg-emerald-50/60 rounded-3xl p-8 border border-emerald-100 hover:shadow-xl transition-all">
                     <div
                         class="w-14 h-14 bg-gemgala text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-gemgala/30">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -83,9 +105,9 @@
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Earn Gems Through Host Activities</h3>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Daily Tasks</h3>
                     <p class="text-slate-600 leading-relaxed">
-                        Earn Gems through livestreams, party rooms, games, gifts, and available host tasks.
+                        Everyday hosts can finish available daily tasks to earn numerous gems with ease up to hundreds dollar weekly.
                     </p>
                 </div>
             </div>
@@ -95,12 +117,12 @@
     <!-- How to Join Section -->
     <section class="py-16 bg-emerald-50/50 border-y border-emerald-100">
         <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-3xl font-extrabold text-slate-900 mb-4">How to Join as a Gemgala Host</h2>
+            <h2 class="text-3xl font-extrabold text-slate-900 mb-4">How to Join Gemgala as Host</h2>
             <p class="text-slate-600 text-lg mb-8">
-                Follow our simple registration process and start your livestreaming journey as a Gemgala Host.
+                For the complete guide to join as a host, please visit our registration page <a href="/registration" class="text-gemgala font-bold underline">right here &rarr;</a>
             </p>
             <a href="/registration" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
-                Start Host Registration &rarr;
+                Go to Registration Page
             </a>
         </div>
     </section>
@@ -131,7 +153,7 @@
 
             <div class="text-center">
                 <a href="/withdrawal" class="btn-glass inline-block px-8 py-3.5 rounded-full font-bold text-base">
-                    Withdrawal Guide &rarr;
+                    Withdrawal Guide
                 </a>
             </div>
         </div>
@@ -229,9 +251,7 @@
                     </button>
                     <div class="accordion-content px-6 bg-slate-50">
                         <p class="py-4 text-slate-600 border-t border-slate-200/60 leading-relaxed">
-                            You must use our official referral link on the <a href="https://getblock.me/u/28002073" target="_blank" rel="noopener noreferrer"
-                                class="text-gemgala font-bold underline">registration page right here</a> to join an
-                            official agency.
+                            You must use this link <a href="https://getblock.me/u/28002073" target="_blank" rel="noopener noreferrer" class="text-gemgala font-bold underline">right here</a> to join an official agency.
                         </p>
                     </div>
                 </div>
@@ -240,15 +260,36 @@
     </section>
 
     <!-- Bottom CTA Banner Section -->
-    <section class="py-16 gradient-bg text-white">
-        <div class="max-w-5xl mx-auto px-4 text-center">
-            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Let's Start Your Livestreaming &amp; Earning Journey on Gemgala</h2>
+    <section class="py-16 gradient-bg text-white relative overflow-hidden">
+        <!-- Transparent Decorative Ornaments (aria-hidden) -->
+        <div class="ornament-wrapper" aria-hidden="true">
+            <div class="ornament-blob ornament-blob-gold size-blob-lg pos-blob-hero-right"></div>
+            <div class="ornament-blob ornament-blob-emerald size-blob-md pos-blob-hero-left"></div>
+            <svg class="ornament-sparkle pos-corner-sparkle-tr size-sparkle-md" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#fbbf24" />
+            </svg>
+            <svg class="ornament-sparkle pos-corner-sparkle-bl size-sparkle-sm" viewBox="0 0 24 24" fill="none">
+                <path
+                    d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"
+                    fill="#34d399" />
+            </svg>
+            <svg class="ornament-gem pos-hero-gem-1 size-gem-sm" viewBox="0 0 48 48" fill="none">
+                <path d="M12 6L4 18L24 44L44 18L36 6H12Z" fill="rgba(255, 255, 255, 0.15)" stroke="#ffffff"
+                    stroke-width="2" stroke-linejoin="round" />
+                <path d="M12 6L24 18M36 6L24 18M4 18H44M24 18V44" stroke="#ffffff" stroke-width="1.5"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Want to Become a Gemgala Host?</h2>
             <p class="text-emerald-100 text-lg max-w-2xl mx-auto mb-8">
-                Join through our official agency and receive guidance as you begin your Gemgala Host journey.
+                Create your own account via our link to join an official Gemgala agency right away. You will receive full mentoring from day one.
             </p>
             <a href="https://getblock.me/u/28002073" target="_blank" rel="noopener noreferrer"
                 class="bg-white text-gemgala hover:bg-emerald-50 px-9 py-4 rounded-full font-extrabold text-lg shadow-xl inline-block transition-transform hover:scale-105">
-                Become a Gemgala Host
+                Join as Host
             </a>
         </div>
     </section>
@@ -355,6 +396,3 @@
             });
         });
     </script>
-</body>
-
-</html>
