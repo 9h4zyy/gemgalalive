@@ -1,0 +1,2 @@
+[     439ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8080/favicon.ico:0
+[    3447ms] [WARNING] The resource https://halavoicechat.com/wp-content/uploads/2026/10/Hero-Host-Page.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:8080/host.html:0

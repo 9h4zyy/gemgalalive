@@ -1,0 +1,160 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - link "Hala Live Home" [ref=f5e4] [cursor=pointer]:
+        - /url: /hala-live
+        - img "Hala Live Official Logo" [ref=f5e5]
+      - navigation "Main Navigation" [ref=f5e6]:
+        - link "Home" [ref=f5e7] [cursor=pointer]:
+          - /url: /hala-live
+        - link "Agency" [ref=f5e8] [cursor=pointer]:
+          - /url: /agency
+        - link "Host" [ref=f5e9] [cursor=pointer]:
+          - /url: /host
+        - link "Contact" [ref=f5e10] [cursor=pointer]:
+          - /url: /contact
+      - button "Join Hala" [ref=f5e13] [cursor=pointer]
+  - main [ref=f5e17]:
+    - generic [ref=f5e18]:
+      - text: HALA
+      - generic [ref=f5e20]:
+        - generic [ref=f5e21]:
+          - generic [ref=f5e22]: Hala Customer Support
+          - heading "Contact for Hala Assistance" [level=1] [ref=f5e25]
+          - paragraph [ref=f5e26]: Contact Hala for support, questions, and assistance. Reach our team through Telegram, WhatsApp, or our contact form.
+          - generic [ref=f5e27]:
+            - link "Send Message" [ref=f5e28] [cursor=pointer]:
+              - /url: "#contact-section"
+            - link "Email Us" [ref=f5e29] [cursor=pointer]:
+              - /url: mailto:halalive2026@gmail.com
+        - generic [ref=f5e30]:
+          - generic [ref=f5e37]:
+            - generic [ref=f5e38]: Support Team
+            - generic [ref=f5e39]: Always Connected
+          - img "Contact for Hala Assistance" [ref=f5e42]
+    - generic [ref=f5e50]:
+      - generic [ref=f5e51]:
+        - heading "Contact Us" [level=2] [ref=f5e52]
+        - paragraph [ref=f5e53]: Reach out through your favorite channels or drop us a direct inquiry below
+      - generic [ref=f5e54]:
+        - generic [ref=f5e55]:
+          - heading "Official Channels" [level=3] [ref=f5e56]
+          - generic [ref=f5e57]:
+            - link "TikTok @halalivechat" [ref=f5e58] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@halalivechat
+              - generic [ref=f5e62]:
+                - text: TikTok
+                - generic [ref=f5e63]: "@halalivechat"
+            - link "Instagram @halalivechat" [ref=f5e67] [cursor=pointer]:
+              - /url: https://www.instagram.com/halalivechat
+              - generic [ref=f5e71]:
+                - text: Instagram
+                - generic [ref=f5e72]: "@halalivechat"
+            - link "Threads @halalivechat" [ref=f5e76] [cursor=pointer]:
+              - /url: https://www.threads.net/@halalivechat
+              - generic [ref=f5e80]:
+                - text: Threads
+                - generic [ref=f5e81]: "@halalivechat"
+            - link "X (Twitter) @halalivechat" [ref=f5e85] [cursor=pointer]:
+              - /url: https://x.com/halalivechat
+              - generic [ref=f5e89]:
+                - text: X (Twitter)
+                - generic [ref=f5e90]: "@halalivechat"
+            - link "Facebook halalivechat" [ref=f5e94] [cursor=pointer]:
+              - /url: https://www.facebook.com/halalivechat
+              - generic [ref=f5e98]:
+                - text: Facebook
+                - generic [ref=f5e99]: halalivechat
+            - link "YouTube @halalivechat" [ref=f5e103] [cursor=pointer]:
+              - /url: https://www.youtube.com/@halalivechat
+              - generic [ref=f5e107]:
+                - text: YouTube
+                - generic [ref=f5e108]: "@halalivechat"
+            - link "Email halalive2026@gmail.com" [ref=f5e112] [cursor=pointer]:
+              - /url: mailto:halalive2026@gmail.com
+              - generic [ref=f5e116]:
+                - text: Email
+                - generic [ref=f5e117]: halalive2026@gmail.com
+        - generic [ref=f5e121]:
+          - heading "Send Us a Message" [level=3] [ref=f5e122]
+          - alert [ref=f5e123]:
+            - generic [ref=f5e127]: Thank you! Your message has been sent successfully. Our team will contact you shortly.
+          - generic [ref=f5e128]:
+            - generic [ref=f5e129]:
+              - generic [ref=f5e130]: Full Name *
+              - textbox "Full Name *" [ref=f5e131]:
+                - /placeholder: Enter your full name
+            - generic [ref=f5e132]:
+              - generic [ref=f5e133]: Email Address *
+              - textbox "Email Address *" [ref=f5e134]:
+                - /placeholder: name@example.com
+            - generic [ref=f5e135]:
+              - generic [ref=f5e136]: Preferred Role / Topic
+              - combobox "Preferred Role / Topic" [ref=f5e137]:
+                - option "Host Inquiry" [selected]
+                - option "Agency Partnership"
+                - option "General Question"
+            - generic [ref=f5e138]:
+              - generic [ref=f5e139]: Subject
+              - textbox "Subject" [ref=f5e140]:
+                - /placeholder: Subject of your message
+            - generic [ref=f5e141]:
+              - generic [ref=f5e142]: Message *
+              - textbox "Message *" [ref=f5e143]:
+                - /placeholder: Write your message here...
+            - button "Submit Inquiry" [ref=f5e144] [cursor=pointer]
+  - contentinfo [ref=f5e149]:
+    - generic [ref=f5e150]:
+      - generic [ref=f5e151]:
+        - generic [ref=f5e152]:
+          - link "Hala Live Home" [ref=f5e153] [cursor=pointer]:
+            - /url: /hala-live
+            - img "Hala Live Official Logo" [ref=f5e154]
+          - paragraph [ref=f5e155]: Hala is a free video chat and calling app to meet new friends worldwide, enjoy social connections, and explore earning opportunities.
+        - generic [ref=f5e156]:
+          - heading "Navigation" [level=4] [ref=f5e157]
+          - list [ref=f5e158]:
+            - listitem [ref=f5e159]:
+              - link "Home" [ref=f5e160] [cursor=pointer]:
+                - /url: /hala-live
+            - listitem [ref=f5e161]:
+              - link "Agency" [ref=f5e162] [cursor=pointer]:
+                - /url: /agency
+            - listitem [ref=f5e163]:
+              - link "Host" [ref=f5e164] [cursor=pointer]:
+                - /url: /host
+            - listitem [ref=f5e165]:
+              - link "Contact" [ref=f5e166] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=f5e167]:
+          - heading "Join Programs" [level=4] [ref=f5e168]
+          - list [ref=f5e169]:
+            - listitem [ref=f5e170]:
+              - link "Become Host" [ref=f5e171] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_hostPage?uid=2088653
+            - listitem [ref=f5e172]:
+              - link "Become Agent" [ref=f5e173] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+        - generic [ref=f5e174]:
+          - heading "Connect With Us" [level=4] [ref=f5e175]
+          - generic "Social Media Links" [ref=f5e176]:
+            - link "TikTok @halalivechat" [ref=f5e177] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@halalivechat
+            - link "Instagram @halalivechat" [ref=f5e180] [cursor=pointer]:
+              - /url: https://www.instagram.com/halalivechat
+            - link "Threads @halalivechat" [ref=f5e183] [cursor=pointer]:
+              - /url: https://www.threads.net/@halalivechat
+            - link "X Twitter @halalivechat" [ref=f5e186] [cursor=pointer]:
+              - /url: https://x.com/halalivechat
+            - link "Facebook halalivechat" [ref=f5e189] [cursor=pointer]:
+              - /url: https://www.facebook.com/halalivechat
+            - link "YouTube @halalivechat" [ref=f5e192] [cursor=pointer]:
+              - /url: https://www.youtube.com/@halalivechat
+            - link "Email halalive2026@gmail.com" [ref=f5e195] [cursor=pointer]:
+              - /url: mailto:halalive2026@gmail.com
+      - generic [ref=f5e198]:
+        - paragraph [ref=f5e199]: © 2026 Hala Live. All rights reserved.
+        - paragraph [ref=f5e200]:
+          - text: "Official Website:"
+          - link "halavoicechat.com" [ref=f5e201] [cursor=pointer]:
+            - /url: https://halavoicechat.com/

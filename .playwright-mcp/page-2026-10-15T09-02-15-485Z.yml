@@ -1,0 +1,325 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - link "Hala Live Home" [ref=f4e4] [cursor=pointer]:
+        - /url: /hala-live
+        - img "Hala Live Official Logo" [ref=f4e5]
+      - navigation "Main Navigation" [ref=f4e6]:
+        - link "Home" [ref=f4e7] [cursor=pointer]:
+          - /url: /hala-live
+        - link "Agency" [ref=f4e8] [cursor=pointer]:
+          - /url: /agency
+        - link "Host" [ref=f4e9] [cursor=pointer]:
+          - /url: /host
+        - link "Contact" [ref=f4e10] [cursor=pointer]:
+          - /url: /contact
+      - button "Join Hala" [ref=f4e13] [cursor=pointer]
+  - main [ref=f4e17]:
+    - generic [ref=f4e18]:
+      - text: HALA
+      - generic [ref=f4e20]:
+        - generic [ref=f4e21]:
+          - generic [ref=f4e22]: Official Hala Live Host
+          - heading "Become an Official Hala Host" [level=1] [ref=f4e25]
+          - paragraph [ref=f4e26]: Join as Hala host to become our official team alongside with all the new host bonuses, activity rewards, weekly bonuses, and support from our team
+          - generic [ref=f4e27]:
+            - link "Learn More" [ref=f4e28] [cursor=pointer]:
+              - /url: "#register"
+            - link "Join as Host" [ref=f4e29] [cursor=pointer]:
+              - /url: https://web.hehala.com/h5/index.html#/share_hostPage?uid=2088653
+        - generic [ref=f4e30]:
+          - generic [ref=f4e37]:
+            - generic [ref=f4e38]: Creator Stage
+            - generic [ref=f4e39]: Go Live & Shine
+          - img "Become an Official Hala Host" [ref=f4e42]
+    - generic [ref=f4e50]:
+      - generic [ref=f4e51]:
+        - heading "How to Join as Hala Host" [level=2] [ref=f4e52]
+        - paragraph [ref=f4e53]: Get started in minutes and begin streaming to an eager global audience
+      - generic [ref=f4e54]:
+        - generic [ref=f4e55]:
+          - generic [ref=f4e56]:
+            - generic [ref=f4e57]: "1"
+            - 'heading "Step 1: Open this download link right here" [level=3] [ref=f4e58]'
+            - paragraph [ref=f4e59]: Access the official download link on Google Play Store to install the Hala application.
+          - generic [ref=f4e60]:
+            - generic [ref=f4e61]: "2"
+            - 'heading "Step 2: Install the app" [level=3] [ref=f4e62]'
+            - paragraph [ref=f4e63]: Complete installation and grant camera and microphone permissions for streaming.
+          - generic [ref=f4e64]:
+            - generic [ref=f4e65]: "3"
+            - 'heading "Step 3: Register your account" [level=3] [ref=f4e66]'
+            - paragraph [ref=f4e67]: Sign up using your phone number or social login, and verify your host profile.
+          - generic [ref=f4e68]:
+            - generic [ref=f4e69]: "4"
+            - 'heading "Step 4: Start going live" [level=3] [ref=f4e70]'
+            - paragraph [ref=f4e71]: Launch your first live video stream, connect with viewers, and start earning gifts!
+        - img "Hala Host Registration Guidance Slide" [ref=f4e74]
+    - generic [ref=f4e76]:
+      - generic [ref=f4e77]:
+        - heading "Hala Host Earning Structure" [level=2] [ref=f4e78]
+        - paragraph [ref=f4e79]: Multiple revenue streams delivering predictable and exponential payouts
+      - generic [ref=f4e80]:
+        - generic [ref=f4e81]:
+          - heading "1. Gifts" [level=3] [ref=f4e88]
+          - paragraph [ref=f4e89]: Host earns 70% of the gift value they received
+        - generic [ref=f4e90]:
+          - heading "2. Hourly Reward" [level=3] [ref=f4e95]
+          - paragraph [ref=f4e96]: Host may earn hourly reward around $100–$300
+    - generic [ref=f4e98]:
+      - generic [ref=f4e99]:
+        - heading "How to Join an Agency as Host" [level=2] [ref=f4e100]
+        - paragraph [ref=f4e101]: Connect with a certified agency to unlock tailored support and higher earnings
+      - generic [ref=f4e102]:
+        - heading "Steps" [level=3] [ref=f4e103]
+        - list [ref=f4e104]:
+          - listitem [ref=f4e105]: Open your profile page
+          - listitem [ref=f4e106]: Click the “Agency” menu
+          - listitem [ref=f4e107]: Choose “Join Agent”
+          - listitem [ref=f4e108]: Enter the agency ID, then click “Check”
+          - listitem [ref=f4e109]: If the agency is correct, click “Submit”
+          - listitem [ref=f4e110]: Read the terms & conditions, then click “Sure”
+          - listitem [ref=f4e111]: Read the agency welcome message, then click “Sure”
+      - generic [ref=f4e112]:
+        - generic [ref=f4e113]:
+          - 'img "Step 1: Open your profile page" [ref=f4e115]'
+          - 'heading "Step 1: Open profile page" [level=4] [ref=f4e116]'
+        - generic [ref=f4e117]:
+          - 'img "Step 2: Click the Agency menu" [ref=f4e119]'
+          - 'heading "Step 2: Click Agency menu" [level=4] [ref=f4e120]'
+        - generic [ref=f4e121]:
+          - 'img "Step 3: Choose Join Agent" [ref=f4e123]'
+          - 'heading "Step 3: Choose Join Agent" [level=4] [ref=f4e124]'
+        - generic [ref=f4e125]:
+          - 'img "Step 4: Enter the agency ID, then click Check" [ref=f4e127]'
+          - 'heading "Step 4: Enter agency ID" [level=4] [ref=f4e128]'
+        - generic [ref=f4e129]:
+          - 'img "Step 5: If the agency is correct, click Submit" [ref=f4e131]'
+          - 'heading "Step 5: Submit application" [level=4] [ref=f4e132]'
+        - generic [ref=f4e133]:
+          - 'img "Step 6: Read terms & conditions, click Sure" [ref=f4e135]'
+          - 'heading "Step 6: Accept terms" [level=4] [ref=f4e136]'
+        - generic [ref=f4e137]:
+          - 'img "Step 7: Read agency welcome message, click Sure" [ref=f4e139]'
+          - 'heading "Step 7: Confirm & Welcome" [level=4] [ref=f4e140]'
+    - generic [ref=f4e142]:
+      - generic [ref=f4e143]:
+        - heading "New Host First Week Base Salary" [level=2] [ref=f4e144]
+        - paragraph [ref=f4e145]: Guaranteed base points during your initial orientation week
+      - table [ref=f4e147]:
+        - rowgroup [ref=f4e148]:
+          - row [ref=f4e149]:
+            - columnheader "Requirement" [ref=f4e150]
+            - columnheader "Active Time on Mic" [ref=f4e151]
+            - columnheader "Base Salary (points)" [ref=f4e152]
+            - columnheader "Income Requirement" [ref=f4e153]
+            - columnheader "Total" [ref=f4e154]
+        - rowgroup [ref=f4e155]:
+          - row [ref=f4e156]:
+            - cell [ref=f4e157]:
+              - strong [ref=f4e158]: New hosts who joined Hala in the first week
+            - cell "First 1 Hour" [ref=f4e159]
+            - cell "2000" [ref=f4e160]
+            - cell "None" [ref=f4e162]
+            - cell [ref=f4e163]:
+              - strong [ref=f4e164]: "Minimum: 14,000 Points"
+              - text: (1 hour/day for 7 days)
+              - strong [ref=f4e165]: "Maximum: 42,000 Points"
+              - text: (3 hours/day for 7 days)
+          - row [ref=f4e166]:
+            - cell "First 2 Hours" [ref=f4e167]
+            - cell "4000" [ref=f4e168]
+      - generic [ref=f4e170]:
+        - heading "Notes:" [level=4] [ref=f4e171]
+        - list [ref=f4e172]:
+          - listitem [ref=f4e173]: The maximum active time is 2 hours per day for 7 days.
+          - listitem [ref=f4e174]: The 7-day basic salary period is valid from the host registration date.
+          - listitem [ref=f4e175]: Hosts using multiple accounts or logging in with multiple IPs or devices will be disqualified
+    - generic [ref=f4e177]:
+      - generic [ref=f4e178]:
+        - heading "Ordinary/Regular Host Hourly Reward" [level=2] [ref=f4e179]
+        - paragraph [ref=f4e180]: Progressive level milestones rewarding consistent broadcasting excellence
+      - table [ref=f4e182]:
+        - rowgroup [ref=f4e183]:
+          - row [ref=f4e184]:
+            - columnheader "Level" [ref=f4e185]
+            - columnheader "Income Requirement (past 7 days, points)" [ref=f4e186]
+            - columnheader "Hourly Reward (points)" [ref=f4e187]
+            - columnheader "Maximum Daily Hours" [ref=f4e188]
+        - rowgroup [ref=f4e189]:
+          - row [ref=f4e190]:
+            - cell "S" [ref=f4e191]
+            - cell "50,000,000" [ref=f4e193]
+            - cell [ref=f4e194]:
+              - strong [ref=f4e195]: 180,000/h
+            - cell "2 Hours" [ref=f4e196]
+          - row [ref=f4e197]:
+            - cell "A" [ref=f4e198]
+            - cell "20,000,000" [ref=f4e200]
+            - cell [ref=f4e201]:
+              - strong [ref=f4e202]: 90,000/h
+            - cell "2 Hours" [ref=f4e203]
+          - row [ref=f4e204]:
+            - cell "B" [ref=f4e205]
+            - cell "10,000,000" [ref=f4e207]
+            - cell [ref=f4e208]:
+              - strong [ref=f4e209]: 75,000/h
+            - cell "2 Hours" [ref=f4e210]
+          - row [ref=f4e211]:
+            - cell "C" [ref=f4e212]
+            - cell "7,000,000" [ref=f4e214]
+            - cell [ref=f4e215]:
+              - strong [ref=f4e216]: 54,000/h
+            - cell "2 Hours" [ref=f4e217]
+          - row [ref=f4e218]:
+            - cell "D" [ref=f4e219]
+            - cell "4,000,000" [ref=f4e221]
+            - cell [ref=f4e222]:
+              - strong [ref=f4e223]: 43,000/h
+            - cell "2 Hours" [ref=f4e224]
+          - row [ref=f4e225]:
+            - cell "E" [ref=f4e226]
+            - cell "2,000,000" [ref=f4e228]
+            - cell [ref=f4e229]:
+              - strong [ref=f4e230]: 27,000/h
+            - cell "2 Hours" [ref=f4e231]
+          - row [ref=f4e232]:
+            - cell "F" [ref=f4e233]
+            - cell "1,200,000" [ref=f4e235]
+            - cell [ref=f4e236]:
+              - strong [ref=f4e237]: 18,000/h
+            - cell "2 Hours" [ref=f4e238]
+          - row [ref=f4e239]:
+            - cell "G" [ref=f4e240]
+            - cell "900,000" [ref=f4e242]
+            - cell [ref=f4e243]:
+              - strong [ref=f4e244]: 13,500/h
+            - cell "2 Hours" [ref=f4e245]
+          - row [ref=f4e246]:
+            - cell "H" [ref=f4e247]
+            - cell "300,000" [ref=f4e249]
+            - cell [ref=f4e250]:
+              - strong [ref=f4e251]: 5,000/h
+            - cell "2 Hours" [ref=f4e252]
+          - row [ref=f4e253]:
+            - cell "I" [ref=f4e254]
+            - cell "150,000" [ref=f4e256]
+            - cell [ref=f4e257]:
+              - strong [ref=f4e258]: 3,000/h
+            - cell "2 Hours" [ref=f4e259]
+          - row [ref=f4e260]:
+            - cell "J" [ref=f4e261]
+            - cell "50,000" [ref=f4e263]
+            - cell [ref=f4e264]:
+              - strong [ref=f4e265]: 1,200/h
+            - cell "2 Hours" [ref=f4e266]
+          - row [ref=f4e267]:
+            - cell "K" [ref=f4e268]
+            - cell "24,000" [ref=f4e270]
+            - cell [ref=f4e271]:
+              - strong [ref=f4e272]: 600/h
+            - cell "2 Hours" [ref=f4e273]
+          - row [ref=f4e274]:
+            - cell "L" [ref=f4e275]
+            - cell "No Target" [ref=f4e277]
+            - cell [ref=f4e278]:
+              - strong [ref=f4e279]: 500/h
+            - cell "2 Hours" [ref=f4e280]
+      - generic [ref=f4e281]:
+        - heading "Notes:" [level=4] [ref=f4e282]
+        - list [ref=f4e283]:
+          - listitem [ref=f4e284]: This hourly reward is valid for ordinary/regular hosts only.
+          - listitem [ref=f4e285]: Staying on the mic for more than 15 minutes continuously counts as effective time.
+          - listitem [ref=f4e286]: All rewards are settled in points, and need to be claimed manually every day before 23:59 pm (GMT+5:30).
+          - listitem [ref=f4e287]: Hosts using multiple accounts or logging in with multiple IPs or devices will be disqualified from the hourly reward.
+          - listitem [ref=f4e288]: L-level hourly reward is valid for 7 days from the date of registration. After 7 Days, hosts can be rewarded by 500 points for 2 hours at most.
+    - generic [ref=f4e290]:
+      - generic [ref=f4e291]:
+        - heading "Hala Live Host Rules" [level=2] [ref=f4e292]
+        - paragraph [ref=f4e293]: Standards and community guidelines to ensure fair and safe broadcasting
+      - list [ref=f4e295]:
+        - listitem [ref=f4e296]: It is prohibited for hosts to register multiple accounts. A host can only have one verified ID. Only verified IDs can start live streaming and withdraw earnings.
+        - listitem [ref=f4e297]: It is prohibited to promote other Apps.
+        - listitem [ref=f4e298]: Minors are extremely prohibited.
+        - listitem [ref=f4e299]: Any act of impersonating facial authentication to start live streaming or withdraw earnings will be permanently banned.
+        - listitem [ref=f4e300]: Hala platform strictly prohibits any fraudulent activities. Any violations will result in permanent account suspension
+    - generic [ref=f4e302]:
+      - generic [ref=f4e303]:
+        - heading "Frequently Asked Questions" [level=2] [ref=f4e304]
+        - paragraph [ref=f4e305]: Everything you need to know about starting as a verified Hala host
+      - generic [ref=f4e306]:
+        - generic [ref=f4e307]:
+          - button "1. What is a Hala Host?" [ref=f4e308] [cursor=pointer]
+          - paragraph [ref=f4e312]: A Hala Host is an official Hala team member who can earn from gifts, hourly rewards, and enjoy host bonuses, activity rewards, and team support.
+        - generic [ref=f4e313]:
+          - button "2. How do I become a Hala Host?" [ref=f4e314] [cursor=pointer]
+          - paragraph [ref=f4e318]: Download and install the app, register your account, and complete your profile to join as a Hala Host.
+        - generic [ref=f4e319]:
+          - button "3. How do Hala Hosts earn money?" [ref=f4e320] [cursor=pointer]
+          - paragraph [ref=f4e324]: Hosts earn 70% of the gift value they receive and may also earn hourly rewards of around $100-300.
+        - generic [ref=f4e325]:
+          - button "4. How can I join a Hala Agency as a Host?" [ref=f4e326] [cursor=pointer]
+          - paragraph [ref=f4e330]: Go to your profile, select the Agency menu, choose Join Agent, enter the agency ID, and complete the confirmation steps.
+        - generic [ref=f4e331]:
+          - button "5. What benefits do Hala Hosts receive?" [ref=f4e332] [cursor=pointer]
+          - paragraph [ref=f4e336]: Hala Hosts can access new host bonuses, activity rewards, weekly bonuses, and support from the Hala team.
+    - generic [ref=f4e339]:
+      - heading "Become an Official Hala Host" [level=2] [ref=f4e340]
+      - paragraph [ref=f4e341]: Start streaming today, connect with fans globally, and earn guaranteed weekly base points and gifts.
+      - link "Join as Host" [ref=f4e342] [cursor=pointer]:
+        - /url: https://web.hehala.com/h5/index.html#/share_hostPage?uid=2088653
+  - contentinfo [ref=f4e343]:
+    - generic [ref=f4e344]:
+      - generic [ref=f4e345]:
+        - generic [ref=f4e346]:
+          - link "Hala Live Home" [ref=f4e347] [cursor=pointer]:
+            - /url: /hala-live
+            - img "Hala Live Official Logo" [ref=f4e348]
+          - paragraph [ref=f4e349]: Hala is a free video chat and calling app to meet new friends worldwide, enjoy social connections, and explore earning opportunities.
+        - generic [ref=f4e350]:
+          - heading "Navigation" [level=4] [ref=f4e351]
+          - list [ref=f4e352]:
+            - listitem [ref=f4e353]:
+              - link "Home" [ref=f4e354] [cursor=pointer]:
+                - /url: /hala-live
+            - listitem [ref=f4e355]:
+              - link "Agency" [ref=f4e356] [cursor=pointer]:
+                - /url: /agency
+            - listitem [ref=f4e357]:
+              - link "Host" [ref=f4e358] [cursor=pointer]:
+                - /url: /host
+            - listitem [ref=f4e359]:
+              - link "Contact" [ref=f4e360] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=f4e361]:
+          - heading "Join Programs" [level=4] [ref=f4e362]
+          - list [ref=f4e363]:
+            - listitem [ref=f4e364]:
+              - link "Become Host" [ref=f4e365] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_hostPage?uid=2088653
+            - listitem [ref=f4e366]:
+              - link "Become Agent" [ref=f4e367] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+        - generic [ref=f4e368]:
+          - heading "Connect With Us" [level=4] [ref=f4e369]
+          - generic "Social Media Links" [ref=f4e370]:
+            - link "TikTok @halalivechat" [ref=f4e371] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@halalivechat
+            - link "Instagram @halalivechat" [ref=f4e374] [cursor=pointer]:
+              - /url: https://www.instagram.com/halalivechat
+            - link "Threads @halalivechat" [ref=f4e377] [cursor=pointer]:
+              - /url: https://www.threads.net/@halalivechat
+            - link "X Twitter @halalivechat" [ref=f4e380] [cursor=pointer]:
+              - /url: https://x.com/halalivechat
+            - link "Facebook halalivechat" [ref=f4e383] [cursor=pointer]:
+              - /url: https://www.facebook.com/halalivechat
+            - link "YouTube @halalivechat" [ref=f4e386] [cursor=pointer]:
+              - /url: https://www.youtube.com/@halalivechat
+            - link "Email halalive2026@gmail.com" [ref=f4e389] [cursor=pointer]:
+              - /url: mailto:halalive2026@gmail.com
+      - generic [ref=f4e392]:
+        - paragraph [ref=f4e393]: © 2026 Hala Live. All rights reserved.
+        - paragraph [ref=f4e394]:
+          - text: "Official Website:"
+          - link "halavoicechat.com" [ref=f4e395] [cursor=pointer]:
+            - /url: https://halavoicechat.com/

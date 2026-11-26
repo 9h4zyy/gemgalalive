@@ -1,0 +1,299 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Hala Live Home" [ref=e4] [cursor=pointer]:
+        - /url: /hala-live
+        - img "Hala Live Official Logo" [ref=e5]
+      - navigation "Main Navigation" [ref=e6]:
+        - link "Home" [ref=e7] [cursor=pointer]:
+          - /url: /hala-live
+        - link "Agency" [ref=e8] [cursor=pointer]:
+          - /url: /agency
+        - link "Host" [ref=e9] [cursor=pointer]:
+          - /url: /host
+        - link "Contact" [ref=e10] [cursor=pointer]:
+          - /url: /contact
+      - button "Join Hala" [ref=e13] [cursor=pointer]
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - text: HALA
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Official Hala Agency Partnership
+          - heading "Become an Official Hala Agency" [level=1] [ref=e25]
+          - paragraph [ref=e26]: Invite other users to grow your team and earnings with hosts from all over the world.
+          - generic [ref=e27]:
+            - link "Learn More" [ref=e28] [cursor=pointer]:
+              - /url: "#register"
+            - link "Register Agency" [ref=e29] [cursor=pointer]:
+              - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+        - generic [ref=e30]:
+          - generic [ref=e37]:
+            - generic [ref=e38]: Agency Hub
+            - generic [ref=e39]: Build Your Team
+          - img "Become an Official Hala Agency" [ref=e42]
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - heading "How to Register Your Hala Agency" [level=2] [ref=e46]
+        - paragraph [ref=e47]: Complete simple steps to set up your agency and start onboarding hosts
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]: "1"
+          - 'heading "Step 1: Open “Agency Center” on your profile" [level=3] [ref=e51]'
+          - paragraph [ref=e52]: Download the
+        - generic [ref=e53]:
+          - generic [ref=e54]: "2"
+          - 'heading "Step 2: Click “Create an Agency”" [level=3] [ref=e55]'
+          - paragraph [ref=e56]: Locate and tap the agency creation option in your user menu to initialize registration.
+        - generic [ref=e57]:
+          - generic [ref=e58]: "3"
+          - 'heading "Step 3: Input all the agency information" [level=3] [ref=e59]'
+          - paragraph [ref=e60]: Fill in the required profile credentials, country details, and contact numbers accurately.
+        - generic [ref=e61]:
+          - generic [ref=e62]: "4"
+          - 'heading "Step 4: Choose your admin then ask for your admin approval" [level=3] [ref=e63]'
+          - paragraph [ref=e64]: Submit your verification code and await swift verification from the platform administration.
+      - generic [ref=e65]:
+        - img "Hala Agency Registration Guidance Slide" [ref=e67]
+        - generic [ref=e68]:
+          - generic [ref=e69]: Official In-App Registration Flow
+          - generic [ref=e73]: Click image to zoom
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - heading "Hala Agency Commission" [level=2] [ref=e77]
+        - paragraph [ref=e78]: Transparent tiered commission framework designed to maximize your income
+      - generic [ref=e79]:
+        - heading "Commission Table" [level=3] [ref=e80]
+        - table [ref=e82]:
+          - rowgroup [ref=e83]:
+            - row [ref=e84]:
+              - columnheader "Level" [ref=e85]
+              - columnheader "Total Income (past 30 days)" [ref=e86]
+              - columnheader "Commission Rate" [ref=e87]
+          - rowgroup [ref=e88]:
+            - row [ref=e89]:
+              - cell "D" [ref=e90]
+              - cell "0 - 2M" [ref=e92]
+              - cell [ref=e93]:
+                - strong [ref=e94]: 4%
+            - row [ref=e95]:
+              - cell "C" [ref=e96]
+              - cell "2M - 10M" [ref=e98]
+              - cell [ref=e99]:
+                - strong [ref=e100]: 8%
+            - row [ref=e101]:
+              - cell "B" [ref=e102]
+              - cell "10M - 50M" [ref=e104]
+              - cell [ref=e105]:
+                - strong [ref=e106]: 12%
+            - row [ref=e107]:
+              - cell "A" [ref=e108]
+              - cell "50 - 150M" [ref=e110]
+              - cell [ref=e111]:
+                - strong [ref=e112]: 16%
+            - row [ref=e113]:
+              - cell "S" [ref=e114]
+              - cell "150M+" [ref=e116]
+              - cell [ref=e117]:
+                - strong [ref=e118]: 20%
+        - generic [ref=e119]:
+          - heading "Notes:" [level=4] [ref=e120]
+          - list [ref=e121]:
+            - listitem [ref=e122]: Total income = Your agency income + Each of your sub-agencies income
+            - listitem [ref=e123]: Agency ratio will be credited in real-time when the host receives a gift.
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e126]: Host Revenue
+          - heading "Commission from Host" [level=3] [ref=e127]
+          - paragraph [ref=e128]: Agent earns a percentage of their hosts’ total earnings (excluding their platform rewards, rankings, tasks, etc.)
+          - generic [ref=e129]:
+            - paragraph [ref=e130]: "How to calculate commission from only hosts:"
+            - paragraph [ref=e131]: 1. Total Income × commission rate
+        - generic [ref=e132]:
+          - generic [ref=e133]: Sub-agent Revenue
+          - heading "Commission from Sub-agent" [level=3] [ref=e134]
+          - paragraph [ref=e135]: Agents also earn a percentage of their sub-agents’ total earnings.
+          - generic [ref=e136]:
+            - paragraph [ref=e137]: "How to calculate commission from sub-agents:"
+            - paragraph [ref=e138]: (Your agency ratio − Sub-agency ratio rate) × Your total income.
+      - generic [ref=e139]:
+        - heading "Commission Calculation Example" [level=3] [ref=e140]
+        - img "Hala Agency Commission Calculation Hierarchy Diagram" [ref=e142]
+        - generic [ref=e143]:
+          - generic [ref=e144]:
+            - heading "Total Valid Incomes" [level=4] [ref=e145]
+            - list [ref=e146]:
+              - listitem [ref=e147]:
+                - strong [ref=e148]: Agency A’s total valid income
+                - text: = Agency A + Sub-agency B + C + D + E + F (10M + 20M + 70M + 20M + 30M + 80M) =
+                - strong [ref=e149]: 230M
+                - text: Therefore, Agency A’s ratio rate is
+                - strong [ref=e150]: 20%
+                - text: (refer to the table in section 1)
+              - listitem [ref=e151]:
+                - strong [ref=e152]: Agency B’s total valid income
+                - text: = B + D + E 20M + 20M + 30M =
+                - strong [ref=e153]: 70M
+                - text: Therefore, Agency B’s ratio rate is
+                - strong [ref=e154]: 16%
+              - listitem [ref=e155]:
+                - strong [ref=e156]: Agency C’s total valid income
+                - text: = C + F 70M + 80M =
+                - strong [ref=e157]: 150M
+                - text: Therefore, Agency C’s ratio rate is
+                - strong [ref=e158]: 20%
+          - generic [ref=e159]:
+            - heading "Commission Calculations" [level=4] [ref=e160]
+            - list [ref=e161]:
+              - listitem [ref=e162]:
+                - text: Agency A's ratio from Agency B = (20% − 16%) × (20M + 20M + 30M) = 2.8M Agency A's ratio from Agency C = (20% − 20%) × (70M + 80M) = 0 Therefore, Agency A's total ratio from sub-agencies is
+                - strong [ref=e163]: 2.8M + 0 = 2.8M = $280 USD
+              - listitem [ref=e164]:
+                - text: Agency B's ratio from Agency D = (16% − 12%) × 20M = 0.8M Agency B's ratio from Agency E = (16% − 12%) × 30M = 1.2M Therefore, Agency B's total ratio from sub-agencies is
+                - strong [ref=e165]: 0.8M + 1.2M = 2M = $200 USD
+              - listitem [ref=e166]:
+                - text: Agency C's ratio from Agency F = (20% − 16%) × 80M = 3.2M Therefore, Agency C's total ratio from sub-agencies is
+                - strong [ref=e167]: 3.2M = $320 USD
+              - listitem [ref=e168]: Since Agency D, E, and F have no sub-agency, they don’t earn sub-agency ratio.
+    - generic [ref=e170]:
+      - generic [ref=e171]:
+        - heading "How to Withdraw Hala Earnings" [level=2] [ref=e172]
+        - paragraph [ref=e173]: Straightforward withdrawal flow straight to your preferred payment account
+      - generic [ref=e174]:
+        - generic [ref=e175]:
+          - 'img "Step 1: Open your profile and click your Points" [ref=e177]'
+          - 'heading "Step 1: Open your profile and click your “Points”" [level=3] [ref=e178]'
+        - generic [ref=e179]:
+          - 'img "Step 2: Click the Currency menu" [ref=e181]'
+          - 'heading "Step 2: Click the “Currency” menu" [level=3] [ref=e182]'
+        - generic [ref=e183]:
+          - 'img "Step 3: Choose your currency" [ref=e185]'
+          - 'heading "Step 3: Choose your currency" [level=3] [ref=e186]'
+        - generic [ref=e187]:
+          - 'img "Step 4: Choose your payment method and enter the amount" [ref=e189]'
+          - 'heading "Step 4: Choose your payment method and enter the amount" [level=3] [ref=e190]'
+      - generic [ref=e191]:
+        - generic [ref=e192]:
+          - heading "Complete Hala Live Agent & Host Tutorials" [level=3] [ref=e193]
+          - paragraph [ref=e194]: Swipe or click arrows to explore the visual step-by-step guidance slides
+        - generic [ref=e195]:
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - 'img "Part 1: How to Become a Host" [ref=e199]'
+              - generic [ref=e200]: "Part 1: How to Become a Host"
+            - generic [ref=e201]:
+              - 'img "Part 2: How to Become an Agent" [ref=e202]'
+              - generic [ref=e203]: "Part 2: How to Become an Agent"
+            - generic [ref=e204]:
+              - 'img "Part 3: Inviting Hosts & Sub-agents Methods" [ref=e205]'
+              - generic [ref=e206]: "Part 3: Inviting Hosts & Sub-agents Methods"
+            - generic [ref=e207]:
+              - 'img "Part 4: How to Invite Host" [ref=e208]'
+              - generic [ref=e209]: "Part 4: How to Invite Host"
+            - generic [ref=e210]:
+              - 'img "Part 5: How to Invite Sub-agents" [ref=e211]'
+              - generic [ref=e212]: "Part 5: How to Invite Sub-agents"
+          - button "Previous Slide" [ref=e213] [cursor=pointer]
+          - button "Next Slide" [ref=e216] [cursor=pointer]
+          - tablist [ref=e219]:
+            - button "Go to slide 1" [ref=e220] [cursor=pointer]
+            - button "Go to slide 2" [ref=e221] [cursor=pointer]
+            - button "Go to slide 3" [ref=e222] [cursor=pointer]
+            - button "Go to slide 4" [ref=e223] [cursor=pointer]
+            - button "Go to slide 5" [ref=e224] [cursor=pointer]
+    - generic [ref=e226]:
+      - generic [ref=e227]:
+        - heading "Hala Live Agency Rules" [level=2] [ref=e228]
+        - paragraph [ref=e229]: Please adhere to platform standards to maintain a safe, professional agency ecosystem
+      - list [ref=e231]:
+        - listitem [ref=e232]: Agents are not allowed to spam "join agency" invitations to hosts and users.
+        - listitem [ref=e233]: Agents are not allowed to recruit hosts from other agents on the platform.
+        - listitem [ref=e234]: It is prohibited to promote other Apps.
+        - listitem [ref=e235]: Hala Live strictly prohibits any fraudulent activities. Any violations will result in permanent account suspension.
+        - listitem [ref=e236]: If the agent does not process the request to leave the agency within 7 days, the host will automatically leave the agency.
+        - listitem [ref=e237]: Hosts who have been with the agency for less than 24 hours can leave the agency immediately after submitting their first request.
+        - listitem [ref=e238]: After submitting a request to leave, regardless of whether the request is approved, the hosts cannot submit another request within 30 days.
+    - generic [ref=e240]:
+      - generic [ref=e241]:
+        - heading "Frequently Asked Questions" [level=2] [ref=e242]
+        - paragraph [ref=e243]: Common questions regarding agency requirements, commissions, and policies
+      - generic [ref=e244]:
+        - generic [ref=e245]:
+          - button "1. How do I register as a Hala Agency?" [ref=e246] [cursor=pointer]
+          - paragraph [ref=e250]: Download and install the app, create an account, complete your profile and agency information, then click “Confirm” to finish registration.
+        - generic [ref=e251]:
+          - button "2. How does the Hala Agency commission work?" [ref=e252] [cursor=pointer]
+          - paragraph [ref=e256]: Your commission is based on your agency’s total income from hosts and sub-agencies. The commission rate ranges from 4% to 20% depending on your agency level.
+        - generic [ref=e257]:
+          - button "3. How do I earn commission from hosts and sub-agencies?" [ref=e258] [cursor=pointer]
+          - paragraph [ref=e262]: You earn a percentage from your hosts’ total earnings and additional commission from sub-agencies based on the difference between your agency level and their commission rate.
+        - generic [ref=e263]:
+          - button "4. How can I withdraw my Hala earnings?" [ref=e264] [cursor=pointer]
+          - paragraph [ref=e268]: Go to Profile → Points → Currency, choose your currency, select a payment method, and enter the amount you want to withdraw.
+        - generic [ref=e269]:
+          - button "5. What if I have problems regarding my agency registration or commission?" [ref=e270] [cursor=pointer]
+          - paragraph [ref=e274]:
+            - text: Please contact our team
+            - link "right here" [ref=e275] [cursor=pointer]:
+              - /url: /contact
+            - text: .
+    - generic [ref=e278]:
+      - heading "Become an Official Hala Agent" [level=2] [ref=e279]
+      - paragraph [ref=e280]: Expand your agency network, support talent, and unlock top-tier weekly rewards.
+      - link "Join Hala" [ref=e281] [cursor=pointer]:
+        - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+  - contentinfo [ref=e282]:
+    - generic [ref=e283]:
+      - generic [ref=e284]:
+        - generic [ref=e285]:
+          - link "Hala Live Home" [ref=e286] [cursor=pointer]:
+            - /url: /hala-live
+            - img "Hala Live Official Logo" [ref=e287]
+          - paragraph [ref=e288]: Hala is a free video chat and calling app to meet new friends worldwide, enjoy social connections, and explore earning opportunities.
+        - generic [ref=e289]:
+          - heading "Navigation" [level=4] [ref=e290]
+          - list [ref=e291]:
+            - listitem [ref=e292]:
+              - link "Home" [ref=e293] [cursor=pointer]:
+                - /url: /hala-live
+            - listitem [ref=e294]:
+              - link "Agency" [ref=e295] [cursor=pointer]:
+                - /url: /agency
+            - listitem [ref=e296]:
+              - link "Host" [ref=e297] [cursor=pointer]:
+                - /url: /host
+            - listitem [ref=e298]:
+              - link "Contact" [ref=e299] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e300]:
+          - heading "Join Programs" [level=4] [ref=e301]
+          - list [ref=e302]:
+            - listitem [ref=e303]:
+              - link "Become Host" [ref=e304] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_hostPage?uid=2088653
+            - listitem [ref=e305]:
+              - link "Become Agent" [ref=e306] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+        - generic [ref=e307]:
+          - heading "Connect With Us" [level=4] [ref=e308]
+          - generic "Social Media Links" [ref=e309]:
+            - link "TikTok @halalivechat" [ref=e310] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@halalivechat
+            - link "Instagram @halalivechat" [ref=e313] [cursor=pointer]:
+              - /url: https://www.instagram.com/halalivechat
+            - link "Threads @halalivechat" [ref=e316] [cursor=pointer]:
+              - /url: https://www.threads.net/@halalivechat
+            - link "X Twitter @halalivechat" [ref=e319] [cursor=pointer]:
+              - /url: https://x.com/halalivechat
+            - link "Facebook halalivechat" [ref=e322] [cursor=pointer]:
+              - /url: https://www.facebook.com/halalivechat
+            - link "YouTube @halalivechat" [ref=e325] [cursor=pointer]:
+              - /url: https://www.youtube.com/@halalivechat
+            - link "Email halalive2026@gmail.com" [ref=e328] [cursor=pointer]:
+              - /url: mailto:halalive2026@gmail.com
+      - generic [ref=e331]:
+        - paragraph [ref=e332]: © 2026 Hala Live. All rights reserved.
+        - paragraph [ref=e333]:
+          - text: "Official Website:"
+          - link "halavoicechat.com" [ref=e334] [cursor=pointer]:
+            - /url: https://halavoicechat.com/

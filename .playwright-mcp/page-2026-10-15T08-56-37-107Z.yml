@@ -1,0 +1,193 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "Hala Live Home" [ref=f1e4] [cursor=pointer]:
+        - /url: /hala-live
+        - img "Hala Live Official Logo" [ref=f1e5]
+      - navigation "Main Navigation" [ref=f1e6]:
+        - link "Home" [ref=f1e7] [cursor=pointer]:
+          - /url: /hala-live
+        - link "Agency" [ref=f1e8] [cursor=pointer]:
+          - /url: /agency
+        - link "Host" [ref=f1e9] [cursor=pointer]:
+          - /url: /host
+        - link "Contact" [ref=f1e10] [cursor=pointer]:
+          - /url: /contact
+      - button "Join Hala" [ref=f1e13] [cursor=pointer]
+  - main [ref=f1e17]:
+    - generic [ref=f1e18]:
+      - text: HALA
+      - generic [ref=f1e20]:
+        - generic [ref=f1e21]:
+          - generic [ref=f1e22]: Official Hala Live Platform
+          - heading "A Free Video Chat & Calls App for New Friends & Connections" [level=1] [ref=f1e25]
+          - paragraph [ref=f1e26]: Hala is a place to make new friends, relationships, or have fun with people from around the world in one free app with a lot of potential to earn.
+          - generic [ref=f1e27]:
+            - link "Learn More" [ref=f1e28] [cursor=pointer]:
+              - /url: "#what-is-hala"
+            - link "Join as Agent" [ref=f1e29] [cursor=pointer]:
+              - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+        - generic [ref=f1e30]:
+          - generic [ref=f1e37]:
+            - generic [ref=f1e38]: Live Streaming
+            - generic [ref=f1e39]: Connect Worldwide
+          - img "A Free Video Chat & Calls App for New Friends & Connections" [ref=f1e42]
+    - generic [ref=f1e51]:
+      - img "Hala Live Ecosystem" [ref=f1e54]
+      - generic [ref=f1e55]:
+        - generic [ref=f1e56]: About Platform
+        - heading "What is Hala?" [level=2] [ref=f1e57]
+        - paragraph [ref=f1e58]: Hala is a platform where you can do video chat, voice call, and messaging for free. Alongside those features, Hala also offers various ways to earn when you’re joining the platform.
+        - generic [ref=f1e59]:
+          - link "Explore Agency" [ref=f1e60] [cursor=pointer]:
+            - /url: /agency
+          - link "Explore Host" [ref=f1e61] [cursor=pointer]:
+            - /url: /host
+    - generic [ref=f1e63]:
+      - generic [ref=f1e64]:
+        - heading "Hala Agent vs Host" [level=2] [ref=f1e65]
+        - paragraph [ref=f1e66]: Find the best path tailored to your passion and goals
+      - table [ref=f1e68]:
+        - rowgroup [ref=f1e69]:
+          - row [ref=f1e70]:
+            - columnheader "Hala Host" [ref=f1e71]
+            - columnheader "Hala Agent" [ref=f1e72]
+        - rowgroup [ref=f1e73]:
+          - row [ref=f1e74]:
+            - cell "Make voice call, video call, and interact with other users" [ref=f1e75]
+            - cell "Build and manage a team of hosts" [ref=f1e76]
+          - row [ref=f1e77]:
+            - cell "Receives gifts and points" [ref=f1e78]
+            - cell "Receives percentage of the team earnings" [ref=f1e79]
+          - row [ref=f1e80]:
+            - cell "For anyone who prefers in front of a camera" [ref=f1e81]
+            - cell "For anyone who prefers to work behind a screen" [ref=f1e82]
+          - row [ref=f1e83]:
+            - cell [ref=f1e84]:
+              - link "About Host" [ref=f1e85] [cursor=pointer]:
+                - /url: /host
+            - cell [ref=f1e86]:
+              - link "About Agency" [ref=f1e87] [cursor=pointer]:
+                - /url: /agency
+    - generic [ref=f1e89]:
+      - generic [ref=f1e90]:
+        - heading "How to Get Started on Hala" [level=2] [ref=f1e91]
+        - paragraph [ref=f1e92]: Follow four simple steps to begin your journey and earn rewards
+      - generic [ref=f1e93]:
+        - generic [ref=f1e94]:
+          - generic [ref=f1e95]: "1"
+          - 'heading "Step 1: Choose Your Preferred Role" [level=3] [ref=f1e96]'
+          - paragraph [ref=f1e97]: Decide whether you want to shine as an on-camera live Host or build a thriving network as an Agency partner.
+        - generic [ref=f1e98]:
+          - generic [ref=f1e99]: "2"
+          - 'heading "Step 2: Download & Register on the App" [level=3] [ref=f1e100]'
+          - paragraph [ref=f1e101]: Download the official Hala app from Play Store, complete registration, and set up your verified profile.
+        - generic [ref=f1e102]:
+          - generic [ref=f1e103]: "3"
+          - 'heading "Step 3: Receive Help & Mentoring" [level=3] [ref=f1e104]'
+          - paragraph [ref=f1e105]: Connect with our dedicated team and mentors to get hands-on guidance, tips, and step-by-step assistance.
+        - generic [ref=f1e106]:
+          - generic [ref=f1e107]: "4"
+          - 'heading "Step 4: Start Your Journey & Earning" [level=3] [ref=f1e108]'
+          - paragraph [ref=f1e109]: Go live or expand your agency team to start earning gifts, points, bonuses, and real weekly payouts.
+    - generic [ref=f1e111]:
+      - generic [ref=f1e112]:
+        - heading "Hala Benefits for Everyone" [level=2] [ref=f1e113]
+        - paragraph [ref=f1e114]: Empowering our community with true flexibility, reach, and rewards
+      - generic [ref=f1e115]:
+        - generic [ref=f1e116]:
+          - heading "Flexible Schedule" [level=3] [ref=f1e120]
+          - paragraph [ref=f1e121]: Whether you’re a host or an agent, you can freely set your own schedule or to maximize your rewards.
+        - generic [ref=f1e122]:
+          - heading "Work from Anywhere" [level=3] [ref=f1e127]
+          - paragraph [ref=f1e128]: Hala is available in various regions all over the world, there’s no limit where people connect to each other.
+        - generic [ref=f1e129]:
+          - heading "Generous Platform & User" [level=3] [ref=f1e135]
+          - paragraph [ref=f1e136]: Hala will make your time valuable with its generous events, rewards, and user base
+    - generic [ref=f1e138]:
+      - generic [ref=f1e139]:
+        - heading "Frequently Asked Questions" [level=2] [ref=f1e140]
+        - paragraph [ref=f1e141]: Everything you need to know about getting started on Hala
+      - generic [ref=f1e142]:
+        - generic [ref=f1e143]:
+          - button "1. Is Hala Live free?" [ref=f1e144] [cursor=pointer]
+          - paragraph [ref=f1e148]: Yes. Everyone can start on Hala for free.
+        - generic [ref=f1e149]:
+          - button "2. What is the difference between Hala Host vs Hala Agent?" [ref=f1e150] [cursor=pointer]
+          - paragraph [ref=f1e154]: To put it simply, a host is the one doing video calls and other interactions on the app, and an agent is the one working behind the scenes to manage or recruit new hosts.
+        - generic [ref=f1e155]:
+          - button "3. Where can I download Hala?" [ref=f1e156] [cursor=pointer]
+          - paragraph [ref=f1e160]: You can find Hala on the Play Store.
+        - generic [ref=f1e161]:
+          - button "4. Can I start on Hala if I don’t have any experience?" [ref=f1e162] [cursor=pointer]
+          - paragraph [ref=f1e166]: Yes. There aren’t any mandatory requirements to earn on Hala. We will also guide and mentor you along the way.
+        - generic [ref=f1e167]:
+          - button "5. Where can I send my questions regarding Hala?" [ref=f1e168] [cursor=pointer]
+          - paragraph [ref=f1e172]:
+            - text: Feel free to contact our team
+            - link "right here" [ref=f1e173] [cursor=pointer]:
+              - /url: /contact
+            - text: .
+    - generic [ref=f1e176]:
+      - heading "Say Hala to a Free Way to Make New Friends & Earnings" [level=2] [ref=f1e177]
+      - paragraph [ref=f1e178]: Join our vibrant global community today and unlock endless possibilities.
+      - generic [ref=f1e179]:
+        - link "Join Hala as Agent" [ref=f1e180] [cursor=pointer]:
+          - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+        - link "Join Hala as Host" [ref=f1e181] [cursor=pointer]:
+          - /url: https://web.hehala.com/h5/index.html#/share_hostPage?uid=2088653
+  - contentinfo [ref=f1e182]:
+    - generic [ref=f1e183]:
+      - generic [ref=f1e184]:
+        - generic [ref=f1e185]:
+          - link "Hala Live Home" [ref=f1e186] [cursor=pointer]:
+            - /url: /hala-live
+            - img "Hala Live Official Logo" [ref=f1e187]
+          - paragraph [ref=f1e188]: Hala is a free video chat and calling app to meet new friends worldwide, enjoy social connections, and explore earning opportunities.
+        - generic [ref=f1e189]:
+          - heading "Navigation" [level=4] [ref=f1e190]
+          - list [ref=f1e191]:
+            - listitem [ref=f1e192]:
+              - link "Home" [ref=f1e193] [cursor=pointer]:
+                - /url: /hala-live
+            - listitem [ref=f1e194]:
+              - link "Agency" [ref=f1e195] [cursor=pointer]:
+                - /url: /agency
+            - listitem [ref=f1e196]:
+              - link "Host" [ref=f1e197] [cursor=pointer]:
+                - /url: /host
+            - listitem [ref=f1e198]:
+              - link "Contact" [ref=f1e199] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=f1e200]:
+          - heading "Join Programs" [level=4] [ref=f1e201]
+          - list [ref=f1e202]:
+            - listitem [ref=f1e203]:
+              - link "Become Host" [ref=f1e204] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_hostPage?uid=2088653
+            - listitem [ref=f1e205]:
+              - link "Become Agent" [ref=f1e206] [cursor=pointer]:
+                - /url: https://web.hehala.com/h5/index.html#/share_agentPage?uid=2088653
+        - generic [ref=f1e207]:
+          - heading "Connect With Us" [level=4] [ref=f1e208]
+          - generic "Social Media Links" [ref=f1e209]:
+            - link "TikTok @halalivechat" [ref=f1e210] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@halalivechat
+            - link "Instagram @halalivechat" [ref=f1e213] [cursor=pointer]:
+              - /url: https://www.instagram.com/halalivechat
+            - link "Threads @halalivechat" [ref=f1e216] [cursor=pointer]:
+              - /url: https://www.threads.net/@halalivechat
+            - link "X Twitter @halalivechat" [ref=f1e219] [cursor=pointer]:
+              - /url: https://x.com/halalivechat
+            - link "Facebook halalivechat" [ref=f1e222] [cursor=pointer]:
+              - /url: https://www.facebook.com/halalivechat
+            - link "YouTube @halalivechat" [ref=f1e225] [cursor=pointer]:
+              - /url: https://www.youtube.com/@halalivechat
+            - link "Email halalive2026@gmail.com" [ref=f1e228] [cursor=pointer]:
+              - /url: mailto:halalive2026@gmail.com
+      - generic [ref=f1e231]:
+        - paragraph [ref=f1e232]: © 2026 Hala Live. All rights reserved.
+        - paragraph [ref=f1e233]:
+          - text: "Official Website:"
+          - link "halavoicechat.com" [ref=f1e234] [cursor=pointer]:
+            - /url: https://halavoicechat.com/
